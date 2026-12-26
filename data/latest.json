@@ -1,1 +1,1238 @@
-
+{
+ "generated_at": "2026-12-26T07:18:43Z",
+ "generated_at_cairo": "السبت 26 ديسمبر الساعة 09:18",
+ "season": "",
+ "gameweek": {
+  "current": 16,
+  "target": 17,
+  "target_name": "Gameweek 17",
+  "deadline": "2026-12-26T11:00:00Z",
+  "deadline_cairo": "السبت 26 ديسمبر الساعة 13:00",
+  "deadline_passed": false,
+  "finished": false
+ },
+ "entry": {
+  "id": 54837,
+  "team_name": "فريق تجريبي",
+  "manager": "",
+  "bank": 0.0,
+  "squad_value": 105.5,
+  "total_points": 1182,
+  "event_points": 82,
+  "picks_gameweek": 16,
+  "active_chip": null
+ },
+ "squad": [
+  {
+   "id": 385,
+   "name": "Trafford",
+   "full_name": "James Trafford",
+   "pos_id": 1,
+   "pos": "حارس",
+   "team_id": 13,
+   "club": "LEE",
+   "club_name": "Leeds",
+   "price": 5.2,
+   "total_points": 83,
+   "form": 5.4,
+   "points_per_game": 5.2,
+   "selected_by": 11.3,
+   "status": "a",
+   "news": "",
+   "chance_of_playing": null,
+   "next_fixtures": [
+    {
+     "gw": 17,
+     "opponent": "AVL",
+     "home": false,
+     "difficulty": 3,
+     "kickoff": "2026-12-26T12:30:00Z"
+    },
+    {
+     "gw": 18,
+     "opponent": "HUL",
+     "home": false,
+     "difficulty": 3,
+     "kickoff": "2026-12-29T19:30:00Z"
+    },
+    {
+     "gw": 19,
+     "opponent": "EVE",
+     "home": true,
+     "difficulty": 3,
+     "kickoff": "2027-01-01T20:00:00Z"
+    }
+   ],
+   "ep_next": 5.4,
+   "minutes_season": 1440,
+   "_current_gw": 16,
+   "minutes_last6": [
+    90,
+    90,
+    90,
+    90,
+    90,
+    90
+   ],
+   "mins_last6_total": 540,
+   "points_last6": 29,
+   "pick_position": 1,
+   "is_captain": false,
+   "is_vice": false,
+   "proj": 5.26,
+   "flag": ""
+  },
+  {
+   "id": 496,
+   "name": "Kinsky",
+   "full_name": "Antonín Kinský",
+   "pos_id": 1,
+   "pos": "حارس",
+   "team_id": 19,
+   "club": "TOT",
+   "club_name": "Spurs",
+   "price": 4.5,
+   "total_points": 61,
+   "form": 2.8,
+   "points_per_game": 3.8,
+   "selected_by": 16.2,
+   "status": "a",
+   "news": "",
+   "chance_of_playing": null,
+   "next_fixtures": [
+    {
+     "gw": 17,
+     "opponent": "BOU",
+     "home": true,
+     "difficulty": 3,
+     "kickoff": "2026-12-26T15:00:00Z"
+    },
+    {
+     "gw": 18,
+     "opponent": "BHA",
+     "home": true,
+     "difficulty": 4,
+     "kickoff": "2026-12-29T19:30:00Z"
+    },
+    {
+     "gw": 19,
+     "opponent": "MCI",
+     "home": false,
+     "difficulty": 5,
+     "kickoff": "2027-01-03T16:30:00Z"
+    }
+   ],
+   "ep_next": 2.8,
+   "minutes_season": 1440,
+   "_current_gw": 16,
+   "minutes_last6": [
+    90,
+    90,
+    90,
+    90,
+    90,
+    90
+   ],
+   "mins_last6_total": 540,
+   "points_last6": 21,
+   "pick_position": 12,
+   "is_captain": false,
+   "is_vice": false,
+   "proj": 3.21,
+   "flag": ""
+  },
+  {
+   "id": 334,
+   "name": "Muharemović",
+   "full_name": "Tarik Muharemović",
+   "pos_id": 2,
+   "pos": "دفاع",
+   "team_id": 13,
+   "club": "LEE",
+   "club_name": "Leeds",
+   "price": 5.5,
+   "total_points": 85,
+   "form": 5.4,
+   "points_per_game": 5.3,
+   "selected_by": 15.7,
+   "status": "a",
+   "news": "",
+   "chance_of_playing": null,
+   "next_fixtures": [
+    {
+     "gw": 17,
+     "opponent": "AVL",
+     "home": false,
+     "difficulty": 3,
+     "kickoff": "2026-12-26T12:30:00Z"
+    },
+    {
+     "gw": 18,
+     "opponent": "HUL",
+     "home": false,
+     "difficulty": 3,
+     "kickoff": "2026-12-29T19:30:00Z"
+    },
+    {
+     "gw": 19,
+     "opponent": "EVE",
+     "home": true,
+     "difficulty": 3,
+     "kickoff": "2027-01-01T20:00:00Z"
+    }
+   ],
+   "ep_next": 5.4,
+   "minutes_season": 1440,
+   "_current_gw": 16,
+   "minutes_last6": [
+    90,
+    90,
+    90,
+    90,
+    90,
+    90
+   ],
+   "mins_last6_total": 540,
+   "points_last6": 29,
+   "pick_position": 3,
+   "is_captain": false,
+   "is_vice": false,
+   "proj": 5.28,
+   "flag": ""
+  },
+  {
+   "id": 566,
+   "name": "Silva",
+   "full_name": "António João Pereira de Albuquerque Tavares da Silva",
+   "pos_id": 2,
+   "pos": "دفاع",
+   "team_id": 3,
+   "club": "BOU",
+   "club_name": "Bournemouth",
+   "price": 5.3,
+   "total_points": 74,
+   "form": 5.2,
+   "points_per_game": 4.6,
+   "selected_by": 7.6,
+   "status": "a",
+   "news": "",
+   "chance_of_playing": null,
+   "next_fixtures": [
+    {
+     "gw": 17,
+     "opponent": "TOT",
+     "home": false,
+     "difficulty": 3,
+     "kickoff": "2026-12-26T15:00:00Z"
+    },
+    {
+     "gw": 18,
+     "opponent": "CRY",
+     "home": false,
+     "difficulty": 2,
+     "kickoff": "2026-12-30T19:30:00Z"
+    },
+    {
+     "gw": 19,
+     "opponent": "AVL",
+     "home": true,
+     "difficulty": 3,
+     "kickoff": "2027-01-02T17:30:00Z"
+    }
+   ],
+   "ep_next": 5.2,
+   "minutes_season": 1440,
+   "_current_gw": 16,
+   "minutes_last6": [
+    90,
+    90,
+    90,
+    90,
+    90,
+    90
+   ],
+   "mins_last6_total": 540,
+   "points_last6": 34,
+   "pick_position": 4,
+   "is_captain": false,
+   "is_vice": false,
+   "proj": 5.17,
+   "flag": ""
+  },
+  {
+   "id": 504,
+   "name": "Vuskovic",
+   "full_name": "Luka Vušković",
+   "pos_id": 2,
+   "pos": "دفاع",
+   "team_id": 5,
+   "club": "BHA",
+   "club_name": "Brighton",
+   "price": 5.6,
+   "total_points": 95,
+   "form": 5.0,
+   "points_per_game": 5.9,
+   "selected_by": 15.0,
+   "status": "a",
+   "news": "",
+   "chance_of_playing": 100.0,
+   "next_fixtures": [
+    {
+     "gw": 17,
+     "opponent": "FUL",
+     "home": false,
+     "difficulty": 2,
+     "kickoff": "2026-12-26T15:00:00Z"
+    },
+    {
+     "gw": 18,
+     "opponent": "TOT",
+     "home": false,
+     "difficulty": 3,
+     "kickoff": "2026-12-29T19:30:00Z"
+    },
+    {
+     "gw": 19,
+     "opponent": "MUN",
+     "home": true,
+     "difficulty": 2,
+     "kickoff": "2027-01-02T12:30:00Z"
+    }
+   ],
+   "ep_next": 5.0,
+   "minutes_season": 1380,
+   "_current_gw": 16,
+   "minutes_last6": [
+    90,
+    43,
+    90,
+    90,
+    90,
+    90
+   ],
+   "mins_last6_total": 493,
+   "points_last6": 25,
+   "pick_position": 2,
+   "is_captain": false,
+   "is_vice": false,
+   "proj": 5.16,
+   "flag": ""
+  },
+  {
+   "id": 362,
+   "name": "Jacquet",
+   "full_name": "Jeremy Jacquet",
+   "pos_id": 2,
+   "pos": "دفاع",
+   "team_id": 14,
+   "club": "LIV",
+   "club_name": "Liverpool",
+   "price": 5.3,
+   "total_points": 70,
+   "form": 4.0,
+   "points_per_game": 4.4,
+   "selected_by": 9.5,
+   "status": "a",
+   "news": "",
+   "chance_of_playing": 100.0,
+   "next_fixtures": [
+    {
+     "gw": 17,
+     "opponent": "HUL",
+     "home": false,
+     "difficulty": 3,
+     "kickoff": "2026-12-26T17:30:00Z"
+    },
+    {
+     "gw": 18,
+     "opponent": "AVL",
+     "home": false,
+     "difficulty": 3,
+     "kickoff": "2026-12-30T20:15:00Z"
+    },
+    {
+     "gw": 19,
+     "opponent": "COV",
+     "home": true,
+     "difficulty": 2,
+     "kickoff": "2027-01-02T15:00:00Z"
+    }
+   ],
+   "ep_next": 4.0,
+   "minutes_season": 1402,
+   "_current_gw": 16,
+   "minutes_last6": [
+    90,
+    90,
+    90,
+    90,
+    90,
+    90
+   ],
+   "mins_last6_total": 540,
+   "points_last6": 26,
+   "pick_position": 13,
+   "is_captain": false,
+   "is_vice": false,
+   "proj": 4.14,
+   "flag": ""
+  },
+  {
+   "id": 112,
+   "name": "Van Hecke",
+   "full_name": "Jan Paul van Hecke",
+   "pos_id": 2,
+   "pos": "دفاع",
+   "team_id": 19,
+   "club": "TOT",
+   "club_name": "Spurs",
+   "price": 5.2,
+   "total_points": 75,
+   "form": 2.4,
+   "points_per_game": 5.0,
+   "selected_by": 19.4,
+   "status": "a",
+   "news": "",
+   "chance_of_playing": 100.0,
+   "next_fixtures": [
+    {
+     "gw": 17,
+     "opponent": "BOU",
+     "home": true,
+     "difficulty": 3,
+     "kickoff": "2026-12-26T15:00:00Z"
+    },
+    {
+     "gw": 18,
+     "opponent": "BHA",
+     "home": true,
+     "difficulty": 4,
+     "kickoff": "2026-12-29T19:30:00Z"
+    },
+    {
+     "gw": 19,
+     "opponent": "MCI",
+     "home": false,
+     "difficulty": 5,
+     "kickoff": "2027-01-03T16:30:00Z"
+    }
+   ],
+   "ep_next": 2.4,
+   "minutes_season": 1305,
+   "_current_gw": 16,
+   "minutes_last6": [
+    90,
+    90,
+    45,
+    90,
+    0,
+    90
+   ],
+   "mins_last6_total": 405,
+   "points_last6": 18,
+   "pick_position": 15,
+   "is_captain": false,
+   "is_vice": false,
+   "proj": 3.09,
+   "flag": ""
+  },
+  {
+   "id": 426,
+   "name": "B.Fernandes",
+   "full_name": "Bruno Borges Fernandes",
+   "pos_id": 3,
+   "pos": "وسط",
+   "team_id": 16,
+   "club": "MUN",
+   "club_name": "Man Utd",
+   "price": 11.7,
+   "total_points": 86,
+   "form": 7.8,
+   "points_per_game": 5.7,
+   "selected_by": 21.3,
+   "status": "a",
+   "news": "",
+   "chance_of_playing": 100.0,
+   "next_fixtures": [
+    {
+     "gw": 17,
+     "opponent": "NFO",
+     "home": true,
+     "difficulty": 2,
+     "kickoff": "2026-12-27T16:30:00Z"
+    },
+    {
+     "gw": 18,
+     "opponent": "SUN",
+     "home": true,
+     "difficulty": 2,
+     "kickoff": "2026-12-30T19:30:00Z"
+    },
+    {
+     "gw": 19,
+     "opponent": "BHA",
+     "home": false,
+     "difficulty": 4,
+     "kickoff": "2027-01-02T12:30:00Z"
+    }
+   ],
+   "ep_next": 7.8,
+   "minutes_season": 1350,
+   "_current_gw": 16,
+   "minutes_last6": [
+    90,
+    90,
+    90,
+    90,
+    90,
+    90
+   ],
+   "mins_last6_total": 540,
+   "points_last6": 41,
+   "pick_position": 14,
+   "is_captain": false,
+   "is_vice": false,
+   "proj": 7.67,
+   "flag": ""
+  },
+  {
+   "id": 124,
+   "name": "Groß",
+   "full_name": "Pascal Groß",
+   "pos_id": 3,
+   "pos": "وسط",
+   "team_id": 5,
+   "club": "BHA",
+   "club_name": "Brighton",
+   "price": 6.4,
+   "total_points": 100,
+   "form": 5.2,
+   "points_per_game": 6.2,
+   "selected_by": 49.9,
+   "status": "a",
+   "news": "",
+   "chance_of_playing": null,
+   "next_fixtures": [
+    {
+     "gw": 17,
+     "opponent": "FUL",
+     "home": false,
+     "difficulty": 2,
+     "kickoff": "2026-12-26T15:00:00Z"
+    },
+    {
+     "gw": 18,
+     "opponent": "TOT",
+     "home": false,
+     "difficulty": 3,
+     "kickoff": "2026-12-29T19:30:00Z"
+    },
+    {
+     "gw": 19,
+     "opponent": "MUN",
+     "home": true,
+     "difficulty": 2,
+     "kickoff": "2027-01-02T12:30:00Z"
+    }
+   ],
+   "ep_next": 5.2,
+   "minutes_season": 1420,
+   "_current_gw": 16,
+   "minutes_last6": [
+    90,
+    90,
+    90,
+    90,
+    90,
+    90
+   ],
+   "mins_last6_total": 540,
+   "points_last6": 30,
+   "pick_position": 8,
+   "is_captain": false,
+   "is_vice": true,
+   "proj": 5.51,
+   "flag": ""
+  },
+  {
+   "id": 480,
+   "name": "Gibbs-White",
+   "full_name": "Morgan Gibbs-White",
+   "pos_id": 3,
+   "pos": "وسط",
+   "team_id": 18,
+   "club": "NFO",
+   "club_name": "Nott'm Forest",
+   "price": 8.0,
+   "total_points": 69,
+   "form": 5.6,
+   "points_per_game": 4.6,
+   "selected_by": 14.3,
+   "status": "a",
+   "news": "",
+   "chance_of_playing": 100.0,
+   "next_fixtures": [
+    {
+     "gw": 17,
+     "opponent": "MUN",
+     "home": false,
+     "difficulty": 3,
+     "kickoff": "2026-12-27T16:30:00Z"
+    },
+    {
+     "gw": 18,
+     "opponent": "NEW",
+     "home": false,
+     "difficulty": 3,
+     "kickoff": "2026-12-30T19:30:00Z"
+    },
+    {
+     "gw": 19,
+     "opponent": "FUL",
+     "home": true,
+     "difficulty": 2,
+     "kickoff": "2027-01-02T15:00:00Z"
+    }
+   ],
+   "ep_next": 5.6,
+   "minutes_season": 1350,
+   "_current_gw": 16,
+   "minutes_last6": [
+    90,
+    90,
+    90,
+    90,
+    90,
+    90
+   ],
+   "mins_last6_total": 540,
+   "points_last6": 30,
+   "pick_position": 7,
+   "is_captain": false,
+   "is_vice": false,
+   "proj": 5.3,
+   "flag": ""
+  },
+  {
+   "id": 68,
+   "name": "Tavernier",
+   "full_name": "Marcus Tavernier",
+   "pos_id": 3,
+   "pos": "وسط",
+   "team_id": 3,
+   "club": "BOU",
+   "club_name": "Bournemouth",
+   "price": 6.8,
+   "total_points": 84,
+   "form": 3.6,
+   "points_per_game": 5.2,
+   "selected_by": 31.8,
+   "status": "a",
+   "news": "",
+   "chance_of_playing": null,
+   "next_fixtures": [
+    {
+     "gw": 17,
+     "opponent": "TOT",
+     "home": false,
+     "difficulty": 3,
+     "kickoff": "2026-12-26T15:00:00Z"
+    },
+    {
+     "gw": 18,
+     "opponent": "CRY",
+     "home": false,
+     "difficulty": 2,
+     "kickoff": "2026-12-30T19:30:00Z"
+    },
+    {
+     "gw": 19,
+     "opponent": "AVL",
+     "home": true,
+     "difficulty": 3,
+     "kickoff": "2027-01-02T17:30:00Z"
+    }
+   ],
+   "ep_next": 3.6,
+   "minutes_season": 1274,
+   "_current_gw": 16,
+   "minutes_last6": [
+    90,
+    90,
+    28,
+    75,
+    71,
+    80
+   ],
+   "mins_last6_total": 434,
+   "points_last6": 26,
+   "pick_position": 5,
+   "is_captain": false,
+   "is_vice": false,
+   "proj": 4.04,
+   "flag": ""
+  },
+  {
+   "id": 368,
+   "name": "Szoboszlai",
+   "full_name": "Dominik Szoboszlai",
+   "pos_id": 3,
+   "pos": "وسط",
+   "team_id": 14,
+   "club": "LIV",
+   "club_name": "Liverpool",
+   "price": 6.9,
+   "total_points": 57,
+   "form": 3.8,
+   "points_per_game": 4.1,
+   "selected_by": 16.2,
+   "status": "a",
+   "news": "",
+   "chance_of_playing": 100.0,
+   "next_fixtures": [
+    {
+     "gw": 17,
+     "opponent": "HUL",
+     "home": false,
+     "difficulty": 3,
+     "kickoff": "2026-12-26T17:30:00Z"
+    },
+    {
+     "gw": 18,
+     "opponent": "AVL",
+     "home": false,
+     "difficulty": 3,
+     "kickoff": "2026-12-30T20:15:00Z"
+    },
+    {
+     "gw": 19,
+     "opponent": "COV",
+     "home": true,
+     "difficulty": 2,
+     "kickoff": "2027-01-02T15:00:00Z"
+    }
+   ],
+   "ep_next": 3.8,
+   "minutes_season": 1098,
+   "_current_gw": 16,
+   "minutes_last6": [
+    90,
+    90,
+    90,
+    90,
+    90,
+    77
+   ],
+   "mins_last6_total": 527,
+   "points_last6": 28,
+   "pick_position": 6,
+   "is_captain": false,
+   "is_vice": false,
+   "proj": 4.02,
+   "flag": ""
+  },
+  {
+   "id": 411,
+   "name": "Haaland",
+   "full_name": "Erling Haaland",
+   "pos_id": 4,
+   "pos": "هجوم",
+   "team_id": 15,
+   "club": "MCI",
+   "club_name": "Man City",
+   "price": 15.9,
+   "total_points": 114,
+   "form": 8.4,
+   "points_per_game": 7.1,
+   "selected_by": 78.7,
+   "status": "a",
+   "news": "",
+   "chance_of_playing": 100.0,
+   "next_fixtures": [
+    {
+     "gw": 17,
+     "opponent": "NEW",
+     "home": false,
+     "difficulty": 3,
+     "kickoff": "2026-12-26T20:00:00Z"
+    },
+    {
+     "gw": 18,
+     "opponent": "EVE",
+     "home": false,
+     "difficulty": 3,
+     "kickoff": "2026-12-29T20:15:00Z"
+    },
+    {
+     "gw": 19,
+     "opponent": "TOT",
+     "home": true,
+     "difficulty": 3,
+     "kickoff": "2027-01-03T16:30:00Z"
+    }
+   ],
+   "ep_next": 8.4,
+   "minutes_season": 1429,
+   "_current_gw": 16,
+   "minutes_last6": [
+    90,
+    90,
+    90,
+    90,
+    90,
+    90
+   ],
+   "mins_last6_total": 540,
+   "points_last6": 44,
+   "pick_position": 11,
+   "is_captain": true,
+   "is_vice": false,
+   "proj": 7.96,
+   "flag": ""
+  },
+  {
+   "id": 346,
+   "name": "Calvert-Lewin",
+   "full_name": "Dominic Calvert-Lewin",
+   "pos_id": 4,
+   "pos": "هجوم",
+   "team_id": 13,
+   "club": "LEE",
+   "club_name": "Leeds",
+   "price": 6.5,
+   "total_points": 83,
+   "form": 7.0,
+   "points_per_game": 5.2,
+   "selected_by": 29.9,
+   "status": "a",
+   "news": "",
+   "chance_of_playing": 100.0,
+   "next_fixtures": [
+    {
+     "gw": 17,
+     "opponent": "AVL",
+     "home": false,
+     "difficulty": 3,
+     "kickoff": "2026-12-26T12:30:00Z"
+    },
+    {
+     "gw": 18,
+     "opponent": "HUL",
+     "home": false,
+     "difficulty": 3,
+     "kickoff": "2026-12-29T19:30:00Z"
+    },
+    {
+     "gw": 19,
+     "opponent": "EVE",
+     "home": true,
+     "difficulty": 3,
+     "kickoff": "2027-01-01T20:00:00Z"
+    }
+   ],
+   "ep_next": 7.0,
+   "minutes_season": 1389,
+   "_current_gw": 16,
+   "minutes_last6": [
+    90,
+    76,
+    90,
+    90,
+    90,
+    90
+   ],
+   "mins_last6_total": 526,
+   "points_last6": 44,
+   "pick_position": 10,
+   "is_captain": false,
+   "is_vice": false,
+   "proj": 6.72,
+   "flag": ""
+  },
+  {
+   "id": 166,
+   "name": "N.Jackson",
+   "full_name": "Nicolas Jackson",
+   "pos_id": 4,
+   "pos": "هجوم",
+   "team_id": 2,
+   "club": "AVL",
+   "club_name": "Aston Villa",
+   "price": 7.0,
+   "total_points": 83,
+   "form": 5.4,
+   "points_per_game": 5.5,
+   "selected_by": 29.2,
+   "status": "a",
+   "news": "",
+   "chance_of_playing": null,
+   "next_fixtures": [
+    {
+     "gw": 17,
+     "opponent": "LEE",
+     "home": true,
+     "difficulty": 3,
+     "kickoff": "2026-12-26T12:30:00Z"
+    },
+    {
+     "gw": 18,
+     "opponent": "LIV",
+     "home": true,
+     "difficulty": 4,
+     "kickoff": "2026-12-30T20:15:00Z"
+    },
+    {
+     "gw": 19,
+     "opponent": "BOU",
+     "home": false,
+     "difficulty": 3,
+     "kickoff": "2027-01-02T17:30:00Z"
+    }
+   ],
+   "ep_next": 5.4,
+   "minutes_season": 1185,
+   "_current_gw": 16,
+   "minutes_last6": [
+    72,
+    82,
+    73,
+    59,
+    90,
+    87
+   ],
+   "mins_last6_total": 463,
+   "points_last6": 29,
+   "pick_position": 9,
+   "is_captain": false,
+   "is_vice": false,
+   "proj": 5.47,
+   "flag": ""
+  }
+ ],
+ "lineup": {
+  "formation": "4-3-3",
+  "starters": [
+   385,
+   334,
+   566,
+   504,
+   362,
+   426,
+   124,
+   480,
+   411,
+   346,
+   166
+  ],
+  "captain": 411,
+  "vice": 426,
+  "bench": [
+   496,
+   68,
+   368,
+   112
+  ],
+  "projected_points": 63.6,
+  "captain_name": "Haaland",
+  "vice_name": "B.Fernandes",
+  "current_captain_name": "Haaland"
+ },
+ "transfers": [
+  {
+   "out_id": 112,
+   "out_name": "Van Hecke",
+   "out_club": "TOT",
+   "out_pos_id": 2,
+   "out_price": 5.2,
+   "out_proj": 3.09,
+   "out_flag": "",
+   "candidates": [
+    {
+     "id": 449,
+     "name": "Hall",
+     "club": "NEW",
+     "pos_id": 2,
+     "price": 5.2,
+     "total_points": 78,
+     "form": 6.2,
+     "points_per_game": 4.9,
+     "minutes_season": 1439,
+     "next_fixtures": [
+      {
+       "gw": 17,
+       "opponent": "MCI",
+       "home": true,
+       "difficulty": 4,
+       "kickoff": "2026-12-26T20:00:00Z"
+      },
+      {
+       "gw": 18,
+       "opponent": "NFO",
+       "home": true,
+       "difficulty": 2,
+       "kickoff": "2026-12-30T19:30:00Z"
+      }
+     ],
+     "extra_cost": 0.0,
+     "score": 5.62
+    },
+    {
+     "id": 534,
+     "name": "Hume",
+     "club": "SUN",
+     "pos_id": 2,
+     "price": 4.1,
+     "total_points": 62,
+     "form": 6.0,
+     "points_per_game": 4.1,
+     "minutes_season": 1180,
+     "next_fixtures": [
+      {
+       "gw": 17,
+       "opponent": "EVE",
+       "home": false,
+       "difficulty": 3,
+       "kickoff": "2026-12-26T15:00:00Z"
+      },
+      {
+       "gw": 18,
+       "opponent": "MUN",
+       "home": false,
+       "difficulty": 3,
+       "kickoff": "2026-12-30T19:30:00Z"
+      }
+     ],
+     "extra_cost": -1.1,
+     "score": 5.24
+    },
+    {
+     "id": 586,
+     "name": "Mendy",
+     "club": "HUL",
+     "pos_id": 2,
+     "price": 4.1,
+     "total_points": 64,
+     "form": 5.0,
+     "points_per_game": 4.9,
+     "minutes_season": 1059,
+     "next_fixtures": [
+      {
+       "gw": 17,
+       "opponent": "LIV",
+       "home": true,
+       "difficulty": 4,
+       "kickoff": "2026-12-26T17:30:00Z"
+      },
+      {
+       "gw": 18,
+       "opponent": "LEE",
+       "home": true,
+       "difficulty": 3,
+       "kickoff": "2026-12-29T19:30:00Z"
+      }
+     ],
+     "extra_cost": -1.1,
+     "score": 4.9
+    }
+   ]
+  },
+  {
+   "out_id": 496,
+   "out_name": "Kinsky",
+   "out_club": "TOT",
+   "out_pos_id": 1,
+   "out_price": 4.5,
+   "out_proj": 3.21,
+   "out_flag": "",
+   "candidates": [
+    {
+     "id": 250,
+     "name": "Leno",
+     "club": "FUL",
+     "pos_id": 1,
+     "price": 4.5,
+     "total_points": 54,
+     "form": 2.6,
+     "points_per_game": 3.4,
+     "minutes_season": 1440,
+     "next_fixtures": [
+      {
+       "gw": 17,
+       "opponent": "BHA",
+       "home": true,
+       "difficulty": 4,
+       "kickoff": "2026-12-26T15:00:00Z"
+      },
+      {
+       "gw": 18,
+       "opponent": "ARS",
+       "home": true,
+       "difficulty": 4,
+       "kickoff": "2026-12-30T19:30:00Z"
+      }
+     ],
+     "extra_cost": 0.0,
+     "score": 2.89
+    },
+    {
+     "id": 57,
+     "name": "Petrović",
+     "club": "BOU",
+     "pos_id": 1,
+     "price": 4.5,
+     "total_points": 49,
+     "form": 2.6,
+     "points_per_game": 3.1,
+     "minutes_season": 1440,
+     "next_fixtures": [
+      {
+       "gw": 17,
+       "opponent": "TOT",
+       "home": false,
+       "difficulty": 3,
+       "kickoff": "2026-12-26T15:00:00Z"
+      },
+      {
+       "gw": 18,
+       "opponent": "CRY",
+       "home": false,
+       "difficulty": 2,
+       "kickoff": "2026-12-30T19:30:00Z"
+      }
+     ],
+     "extra_cost": 0.0,
+     "score": 2.8
+    },
+    {
+     "id": 110,
+     "name": "Rushworth",
+     "club": "COV",
+     "pos_id": 1,
+     "price": 4.4,
+     "total_points": 42,
+     "form": 2.8,
+     "points_per_game": 2.6,
+     "minutes_season": 1440,
+     "next_fixtures": [
+      {
+       "gw": 17,
+       "opponent": "CHE",
+       "home": true,
+       "difficulty": 3,
+       "kickoff": "2026-12-27T14:00:00Z"
+      },
+      {
+       "gw": 18,
+       "opponent": "BRE",
+       "home": true,
+       "difficulty": 3,
+       "kickoff": "2026-12-30T19:30:00Z"
+      }
+     ],
+     "extra_cost": -0.1,
+     "score": 2.8
+    }
+   ]
+  },
+  {
+   "out_id": 368,
+   "out_name": "Szoboszlai",
+   "out_club": "LIV",
+   "out_pos_id": 3,
+   "out_price": 6.9,
+   "out_proj": 4.02,
+   "out_flag": "",
+   "candidates": [
+    {
+     "id": 453,
+     "name": "Barnes",
+     "club": "NEW",
+     "pos_id": 3,
+     "price": 6.6,
+     "total_points": 98,
+     "form": 9.4,
+     "points_per_game": 6.1,
+     "minutes_season": 1411,
+     "next_fixtures": [
+      {
+       "gw": 17,
+       "opponent": "MCI",
+       "home": true,
+       "difficulty": 4,
+       "kickoff": "2026-12-26T20:00:00Z"
+      },
+      {
+       "gw": 18,
+       "opponent": "NFO",
+       "home": true,
+       "difficulty": 2,
+       "kickoff": "2026-12-30T19:30:00Z"
+      }
+     ],
+     "extra_cost": -0.3,
+     "score": 7.99
+    },
+    {
+     "id": 127,
+     "name": "Gomez",
+     "club": "BHA",
+     "pos_id": 3,
+     "price": 5.1,
+     "total_points": 89,
+     "form": 7.0,
+     "points_per_game": 5.6,
+     "minutes_season": 1344,
+     "next_fixtures": [
+      {
+       "gw": 17,
+       "opponent": "FUL",
+       "home": false,
+       "difficulty": 2,
+       "kickoff": "2026-12-26T15:00:00Z"
+      },
+      {
+       "gw": 18,
+       "opponent": "TOT",
+       "home": false,
+       "difficulty": 3,
+       "kickoff": "2026-12-29T19:30:00Z"
+      }
+     ],
+     "extra_cost": -1.8,
+     "score": 6.63
+    },
+    {
+     "id": 52,
+     "name": "Alysson",
+     "club": "AVL",
+     "pos_id": 3,
+     "price": 5.1,
+     "total_points": 73,
+     "form": 8.4,
+     "points_per_game": 4.9,
+     "minutes_season": 663,
+     "next_fixtures": [
+      {
+       "gw": 17,
+       "opponent": "LEE",
+       "home": true,
+       "difficulty": 3,
+       "kickoff": "2026-12-26T12:30:00Z"
+      },
+      {
+       "gw": 18,
+       "opponent": "LIV",
+       "home": true,
+       "difficulty": 4,
+       "kickoff": "2026-12-30T20:15:00Z"
+      }
+     ],
+     "extra_cost": -1.8,
+     "score": 5.77
+    }
+   ]
+  }
+ ],
+ "warnings": [],
+ "demo": true
+}

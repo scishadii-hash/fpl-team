@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T15:36:51Z",
- "generated_at_cairo": "السبت 26 ديسمبر الساعة 17:36",
+ "generated_at": "2026-12-26T21:37:00Z",
+ "generated_at_cairo": "السبت 26 ديسمبر الساعة 23:37",
  "season": "",
  "gameweek": {
   "current": 17,
@@ -33,10 +33,10 @@
    "club": "BHA",
    "club_name": "Brighton",
    "price": 5.0,
-   "total_points": 91,
-   "form": 5.3,
-   "points_per_game": 5.4,
-   "selected_by": 29.1,
+   "total_points": 97,
+   "form": 6.3,
+   "points_per_game": 5.7,
+   "selected_by": 29.2,
    "status": "a",
    "news": "",
    "chance_of_playing": null,
@@ -63,8 +63,8 @@
      "kickoff": "2027-01-05T19:30:00Z"
     }
    ],
-   "ep_next": 5.3,
-   "minutes_season": 1474,
+   "ep_next": 6.3,
+   "minutes_season": 1530,
    "_current_gw": 17,
    "minutes_last6": [
     90,
@@ -72,14 +72,14 @@
     90,
     90,
     90,
-    31
+    90
    ],
-   "mins_last6_total": 481,
-   "points_last6": 32,
+   "mins_last6_total": 540,
+   "points_last6": 38,
    "pick_position": 1,
    "is_captain": false,
    "is_vice": false,
-   "proj": 5.33,
+   "proj": 6.19,
    "flag": ""
   },
   {
@@ -151,10 +151,10 @@
    "club": "BHA",
    "club_name": "Brighton",
    "price": 5.8,
-   "total_points": 106,
-   "form": 5.0,
-   "points_per_game": 6.2,
-   "selected_by": 55.8,
+   "total_points": 115,
+   "form": 6.5,
+   "points_per_game": 6.8,
+   "selected_by": 55.9,
    "status": "a",
    "news": "",
    "chance_of_playing": null,
@@ -181,8 +181,8 @@
      "kickoff": "2027-01-05T19:30:00Z"
     }
    ],
-   "ep_next": 5.0,
-   "minutes_season": 1348,
+   "ep_next": 6.5,
+   "minutes_season": 1394,
    "_current_gw": 17,
    "minutes_last6": [
     90,
@@ -190,14 +190,73 @@
     67,
     90,
     86,
-    33
+    80
    ],
-   "mins_last6_total": 435,
-   "points_last6": 30,
+   "mins_last6_total": 482,
+   "points_last6": 39,
    "pick_position": 2,
    "is_captain": false,
    "is_vice": false,
-   "proj": 5.22,
+   "proj": 6.56,
+   "flag": ""
+  },
+  {
+   "id": 60,
+   "name": "Hill",
+   "full_name": "James Hill",
+   "pos_id": 2,
+   "pos": "دفاع",
+   "team_id": 3,
+   "club": "BOU",
+   "club_name": "Bournemouth",
+   "price": 6.0,
+   "total_points": 86,
+   "form": 5.0,
+   "points_per_game": 5.1,
+   "selected_by": 13.3,
+   "status": "a",
+   "news": "",
+   "chance_of_playing": null,
+   "next_fixtures": [
+    {
+     "gw": 18,
+     "opponent": "CRY",
+     "home": false,
+     "difficulty": 2,
+     "kickoff": "2026-12-30T19:30:00Z"
+    },
+    {
+     "gw": 19,
+     "opponent": "AVL",
+     "home": true,
+     "difficulty": 3,
+     "kickoff": "2027-01-02T17:30:00Z"
+    },
+    {
+     "gw": 20,
+     "opponent": "BHA",
+     "home": false,
+     "difficulty": 4,
+     "kickoff": "2027-01-05T19:30:00Z"
+    }
+   ],
+   "ep_next": 5.0,
+   "minutes_season": 1530,
+   "_current_gw": 17,
+   "minutes_last6": [
+    90,
+    90,
+    90,
+    90,
+    90,
+    90
+   ],
+   "mins_last6_total": 540,
+   "points_last6": 30,
+   "pick_position": 3,
+   "is_captain": false,
+   "is_vice": false,
+   "proj": 5.17,
    "flag": ""
   },
   {
@@ -213,7 +272,7 @@
    "total_points": 86,
    "form": 4.7,
    "points_per_game": 5.1,
-   "selected_by": 16.0,
+   "selected_by": 16.1,
    "status": "a",
    "news": "",
    "chance_of_playing": null,
@@ -257,65 +316,6 @@
    "is_captain": false,
    "is_vice": false,
    "proj": 4.77,
-   "flag": ""
-  },
-  {
-   "id": 60,
-   "name": "Hill",
-   "full_name": "James Hill",
-   "pos_id": 2,
-   "pos": "دفاع",
-   "team_id": 3,
-   "club": "BOU",
-   "club_name": "Bournemouth",
-   "price": 6.0,
-   "total_points": 83,
-   "form": 4.5,
-   "points_per_game": 4.9,
-   "selected_by": 13.3,
-   "status": "a",
-   "news": "",
-   "chance_of_playing": null,
-   "next_fixtures": [
-    {
-     "gw": 18,
-     "opponent": "CRY",
-     "home": false,
-     "difficulty": 2,
-     "kickoff": "2026-12-30T19:30:00Z"
-    },
-    {
-     "gw": 19,
-     "opponent": "AVL",
-     "home": true,
-     "difficulty": 3,
-     "kickoff": "2027-01-02T17:30:00Z"
-    },
-    {
-     "gw": 20,
-     "opponent": "BHA",
-     "home": false,
-     "difficulty": 4,
-     "kickoff": "2027-01-05T19:30:00Z"
-    }
-   ],
-   "ep_next": 4.5,
-   "minutes_season": 1474,
-   "_current_gw": 17,
-   "minutes_last6": [
-    90,
-    90,
-    90,
-    90,
-    90,
-    35
-   ],
-   "mins_last6_total": 485,
-   "points_last6": 27,
-   "pick_position": 3,
-   "is_captain": false,
-   "is_vice": false,
-   "proj": 4.71,
    "flag": ""
   },
   {
@@ -387,9 +387,9 @@
    "club": "TOT",
    "club_name": "Spurs",
    "price": 5.2,
-   "total_points": 78,
-   "form": 2.5,
-   "points_per_game": 4.9,
+   "total_points": 84,
+   "form": 3.5,
+   "points_per_game": 5.2,
    "selected_by": 19.4,
    "status": "a",
    "news": "",
@@ -417,8 +417,8 @@
      "kickoff": "2027-01-06T19:30:00Z"
     }
    ],
-   "ep_next": 2.5,
-   "minutes_season": 1339,
+   "ep_next": 3.5,
+   "minutes_season": 1395,
    "_current_gw": 17,
    "minutes_last6": [
     90,
@@ -426,14 +426,14 @@
     90,
     0,
     90,
-    28
+    90
    ],
-   "mins_last6_total": 343,
-   "points_last6": 13,
+   "mins_last6_total": 405,
+   "points_last6": 21,
    "pick_position": 14,
    "is_captain": false,
    "is_vice": false,
-   "proj": 2.86,
+   "proj": 3.78,
    "flag": ""
   },
   {
@@ -446,10 +446,10 @@
    "club": "NEW",
    "club_name": "Newcastle",
    "price": 6.6,
-   "total_points": 98,
-   "form": 7.8,
-   "points_per_game": 6.1,
-   "selected_by": 25.5,
+   "total_points": 100,
+   "form": 8.2,
+   "points_per_game": 5.9,
+   "selected_by": 25.7,
    "status": "a",
    "news": "",
    "chance_of_playing": null,
@@ -476,8 +476,8 @@
      "kickoff": "2027-01-07T20:00:00Z"
     }
    ],
-   "ep_next": 7.8,
-   "minutes_season": 1411,
+   "ep_next": 8.2,
+   "minutes_season": 1484,
    "_current_gw": 17,
    "minutes_last6": [
     90,
@@ -485,14 +485,14 @@
     90,
     75,
     90,
-    0
+    75
    ],
-   "mins_last6_total": 435,
-   "points_last6": 47,
+   "mins_last6_total": 510,
+   "points_last6": 49,
    "pick_position": 5,
    "is_captain": false,
    "is_vice": false,
-   "proj": 7.94,
+   "proj": 8.24,
    "flag": ""
   },
   {
@@ -508,7 +508,7 @@
    "total_points": 69,
    "form": 6.7,
    "points_per_game": 4.1,
-   "selected_by": 6.2,
+   "selected_by": 6.3,
    "status": "a",
    "news": "",
    "chance_of_playing": null,
@@ -536,7 +536,7 @@
     }
    ],
    "ep_next": 6.7,
-   "minutes_season": 926,
+   "minutes_season": 951,
    "_current_gw": 17,
    "minutes_last6": [
     86,
@@ -544,9 +544,9 @@
     90,
     60,
     62,
-    31
+    58
    ],
-   "mins_last6_total": 419,
+   "mins_last6_total": 446,
    "points_last6": 40,
    "pick_position": 8,
    "is_captain": false,
@@ -564,10 +564,10 @@
    "club": "BHA",
    "club_name": "Brighton",
    "price": 6.4,
-   "total_points": 101,
-   "form": 4.5,
-   "points_per_game": 5.9,
-   "selected_by": 50.2,
+   "total_points": 103,
+   "form": 4.8,
+   "points_per_game": 6.1,
+   "selected_by": 50.1,
    "status": "a",
    "news": "",
    "chance_of_playing": null,
@@ -594,8 +594,8 @@
      "kickoff": "2027-01-05T19:30:00Z"
     }
    ],
-   "ep_next": 4.5,
-   "minutes_season": 1454,
+   "ep_next": 4.8,
+   "minutes_season": 1510,
    "_current_gw": 17,
    "minutes_last6": [
     90,
@@ -603,14 +603,14 @@
     90,
     90,
     90,
-    32
+    90
    ],
-   "mins_last6_total": 482,
-   "points_last6": 27,
+   "mins_last6_total": 540,
+   "points_last6": 29,
    "pick_position": 7,
    "is_captain": false,
    "is_vice": false,
-   "proj": 4.76,
+   "proj": 5.05,
    "flag": ""
   },
   {
@@ -623,10 +623,10 @@
    "club": "BOU",
    "club_name": "Bournemouth",
    "price": 6.8,
-   "total_points": 85,
-   "form": 3.2,
-   "points_per_game": 5.0,
-   "selected_by": 31.5,
+   "total_points": 86,
+   "form": 3.3,
+   "points_per_game": 5.1,
+   "selected_by": 31.1,
    "status": "a",
    "news": "",
    "chance_of_playing": null,
@@ -653,8 +653,8 @@
      "kickoff": "2027-01-05T19:30:00Z"
     }
    ],
-   "ep_next": 3.2,
-   "minutes_season": 1308,
+   "ep_next": 3.3,
+   "minutes_season": 1364,
    "_current_gw": 17,
    "minutes_last6": [
     90,
@@ -662,14 +662,14 @@
     75,
     71,
     80,
-    28
+    90
    ],
-   "mins_last6_total": 372,
-   "points_last6": 19,
+   "mins_last6_total": 434,
+   "points_last6": 20,
    "pick_position": 13,
    "is_captain": false,
    "is_vice": false,
-   "proj": 3.64,
+   "proj": 3.75,
    "flag": ""
   },
   {
@@ -741,10 +741,10 @@
    "club": "MCI",
    "club_name": "Man City",
    "price": 15.9,
-   "total_points": 114,
-   "form": 7.0,
-   "points_per_game": 7.1,
-   "selected_by": 78.8,
+   "total_points": 126,
+   "form": 9.0,
+   "points_per_game": 7.4,
+   "selected_by": 78.9,
    "status": "a",
    "news": "",
    "chance_of_playing": 100.0,
@@ -771,8 +771,8 @@
      "kickoff": "2027-01-06T20:15:00Z"
     }
    ],
-   "ep_next": 7.0,
-   "minutes_season": 1429,
+   "ep_next": 9.0,
+   "minutes_season": 1502,
    "_current_gw": 17,
    "minutes_last6": [
     90,
@@ -780,14 +780,14 @@
     90,
     90,
     90,
-    0
+    75
    ],
-   "mins_last6_total": 450,
-   "points_last6": 42,
+   "mins_last6_total": 525,
+   "points_last6": 54,
    "pick_position": 10,
    "is_captain": true,
    "is_vice": false,
-   "proj": 7.02,
+   "proj": 8.7,
    "flag": ""
   },
   {
@@ -803,7 +803,7 @@
    "total_points": 85,
    "form": 6.2,
    "points_per_game": 5.0,
-   "selected_by": 30.5,
+   "selected_by": 30.6,
    "status": "a",
    "news": "",
    "chance_of_playing": 100.0,
@@ -862,7 +862,7 @@
    "total_points": 92,
    "form": 6.0,
    "points_per_game": 5.8,
-   "selected_by": 29.1,
+   "selected_by": 29.4,
    "status": "a",
    "news": "",
    "chance_of_playing": null,
@@ -914,8 +914,8 @@
   "starters": [
    109,
    115,
-   334,
    60,
+   334,
    330,
    453,
    95,
@@ -924,17 +924,17 @@
    346,
    166
   ],
-  "captain": 453,
-  "vice": 411,
+  "captain": 411,
+  "vice": 453,
   "bench": [
    1,
+   112,
    68,
-   40,
-   112
+   40
   ],
-  "projected_points": 62.1,
-  "captain_name": "Barnes",
-  "vice_name": "Haaland",
+  "projected_points": 67.0,
+  "captain_name": "Haaland",
+  "vice_name": "Barnes",
   "current_captain_name": "Haaland"
  },
  "transfers": [
@@ -953,10 +953,10 @@
      "club": "HUL",
      "pos_id": 1,
      "price": 4.7,
-     "total_points": 84,
-     "form": 4.2,
+     "total_points": 88,
+     "form": 4.8,
      "points_per_game": 5.2,
-     "minutes_season": 1440,
+     "minutes_season": 1530,
      "next_fixtures": [
       {
        "gw": 18,
@@ -974,7 +974,7 @@
       }
      ],
      "extra_cost": -1.5,
-     "score": 4.74
+     "score": 5.11
     },
     {
      "id": 597,
@@ -1006,55 +1006,15 @@
      "score": 4.09
     },
     {
-     "id": 82,
-     "name": "Kelleher",
-     "club": "BRE",
+     "id": 567,
+     "name": "Horníček",
+     "club": "NEW",
      "pos_id": 1,
      "price": 5.0,
-     "total_points": 63,
-     "form": 3.7,
-     "points_per_game": 3.9,
-     "minutes_season": 1380,
-     "next_fixtures": [
-      {
-       "gw": 18,
-       "opponent": "COV",
-       "home": false,
-       "difficulty": 2,
-       "kickoff": "2026-12-30T19:30:00Z"
-      },
-      {
-       "gw": 19,
-       "opponent": "CRY",
-       "home": true,
-       "difficulty": 2,
-       "kickoff": "2027-01-02T15:00:00Z"
-      }
-     ],
-     "extra_cost": -1.2,
-     "score": 3.89
-    }
-   ]
-  },
-  {
-   "out_id": 112,
-   "out_name": "Van Hecke",
-   "out_club": "TOT",
-   "out_pos_id": 2,
-   "out_price": 5.2,
-   "out_proj": 2.86,
-   "out_flag": "",
-   "candidates": [
-    {
-     "id": 449,
-     "name": "Hall",
-     "club": "NEW",
-     "pos_id": 2,
-     "price": 5.2,
-     "total_points": 78,
-     "form": 5.2,
-     "points_per_game": 4.9,
-     "minutes_season": 1439,
+     "total_points": 55,
+     "form": 4.0,
+     "points_per_game": 3.2,
+     "minutes_season": 1513,
      "next_fixtures": [
       {
        "gw": 18,
@@ -1071,66 +1031,8 @@
        "kickoff": "2027-01-03T14:00:00Z"
       }
      ],
-     "extra_cost": 0.0,
-     "score": 5.39
-    },
-    {
-     "id": 534,
-     "name": "Hume",
-     "club": "SUN",
-     "pos_id": 2,
-     "price": 4.1,
-     "total_points": 63,
-     "form": 5.2,
-     "points_per_game": 3.9,
-     "minutes_season": 1214,
-     "next_fixtures": [
-      {
-       "gw": 18,
-       "opponent": "MUN",
-       "home": false,
-       "difficulty": 3,
-       "kickoff": "2026-12-30T19:30:00Z"
-      },
-      {
-       "gw": 19,
-       "opponent": "HUL",
-       "home": true,
-       "difficulty": 3,
-       "kickoff": "2027-01-02T15:00:00Z"
-      }
-     ],
-     "extra_cost": -1.1,
-     "score": 4.68
-    },
-    {
-     "id": 586,
-     "name": "Mendy",
-     "club": "HUL",
-     "pos_id": 2,
-     "price": 4.1,
-     "total_points": 64,
-     "form": 4.2,
-     "points_per_game": 4.9,
-     "minutes_season": 1059,
-     "next_fixtures": [
-      {
-       "gw": 18,
-       "opponent": "LEE",
-       "home": true,
-       "difficulty": 3,
-       "kickoff": "2026-12-29T19:30:00Z"
-      },
-      {
-       "gw": 19,
-       "opponent": "SUN",
-       "home": false,
-       "difficulty": 3,
-       "kickoff": "2027-01-02T15:00:00Z"
-      }
-     ],
-     "extra_cost": -1.1,
-     "score": 4.61
+     "extra_cost": -1.2,
+     "score": 3.9
     }
    ]
   },
@@ -1207,10 +1109,10 @@
      "club": "LIV",
      "pos_id": 3,
      "price": 8.1,
-     "total_points": 88,
-     "form": 4.7,
-     "points_per_game": 5.5,
-     "minutes_season": 1321,
+     "total_points": 89,
+     "form": 4.8,
+     "points_per_game": 5.2,
+     "minutes_season": 1340,
      "next_fixtures": [
       {
        "gw": 18,
@@ -1228,7 +1130,105 @@
       }
      ],
      "extra_cost": 0.1,
-     "score": 5.02
+     "score": 4.96
+    }
+   ]
+  },
+  {
+   "out_id": 68,
+   "out_name": "Tavernier",
+   "out_club": "BOU",
+   "out_pos_id": 3,
+   "out_price": 6.8,
+   "out_proj": 3.75,
+   "out_flag": "",
+   "candidates": [
+    {
+     "id": 53,
+     "name": "Manzambi",
+     "club": "AVL",
+     "pos_id": 3,
+     "price": 6.2,
+     "total_points": 83,
+     "form": 7.0,
+     "points_per_game": 5.9,
+     "minutes_season": 961,
+     "next_fixtures": [
+      {
+       "gw": 18,
+       "opponent": "LIV",
+       "home": true,
+       "difficulty": 4,
+       "kickoff": "2026-12-30T20:15:00Z"
+      },
+      {
+       "gw": 19,
+       "opponent": "BOU",
+       "home": false,
+       "difficulty": 3,
+       "kickoff": "2027-01-02T17:30:00Z"
+      }
+     ],
+     "extra_cost": -0.6,
+     "score": 5.19
+    },
+    {
+     "id": 156,
+     "name": "Neto",
+     "club": "CHE",
+     "pos_id": 3,
+     "price": 6.6,
+     "total_points": 73,
+     "form": 5.2,
+     "points_per_game": 4.6,
+     "minutes_season": 1206,
+     "next_fixtures": [
+      {
+       "gw": 18,
+       "opponent": "IPS",
+       "home": false,
+       "difficulty": 2,
+       "kickoff": "2026-12-30T20:15:00Z"
+      },
+      {
+       "gw": 19,
+       "opponent": "NEW",
+       "home": true,
+       "difficulty": 3,
+       "kickoff": "2027-01-03T14:00:00Z"
+      }
+     ],
+     "extra_cost": -0.2,
+     "score": 5.11
+    },
+    {
+     "id": 366,
+     "name": "Wirtz",
+     "club": "LIV",
+     "pos_id": 3,
+     "price": 8.1,
+     "total_points": 89,
+     "form": 4.8,
+     "points_per_game": 5.2,
+     "minutes_season": 1340,
+     "next_fixtures": [
+      {
+       "gw": 18,
+       "opponent": "AVL",
+       "home": false,
+       "difficulty": 3,
+       "kickoff": "2026-12-30T20:15:00Z"
+      },
+      {
+       "gw": 19,
+       "opponent": "COV",
+       "home": true,
+       "difficulty": 2,
+       "kickoff": "2027-01-02T15:00:00Z"
+      }
+     ],
+     "extra_cost": 1.3,
+     "score": 4.96
     }
    ]
   }

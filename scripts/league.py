@@ -28,6 +28,10 @@ try:
         best = sorted(boot["elements"], key=lambda p: -p[field])[:10]
         out[key] = [{"name": p["web_name"], "club": code[p["team"]], "n": p[field]} for p in best]
     out["source"] = "FPL"
+    out["players"] = [{"id": p["id"], "name": p["web_name"], "club": code[p["team"]], "pos_id": p["element_type"],
+                       "pos": ["حارس", "دفاع", "وسط", "هجوم"][p["element_type"] - 1], "price": p["now_cost"] / 10,
+                       "total_points": p["total_points"], "form": float(p["form"])}
+                      for p in boot["elements"] if 1 <= p["element_type"] <= 4]
 except Exception as exc:
     print("FPL غير متاح:", exc)
     out["results"], out["source"] = season("2026-27"), "openfootball"

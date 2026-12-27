@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T21:37:00Z",
- "generated_at_cairo": "السبت 26 ديسمبر الساعة 23:37",
+ "generated_at": "2026-12-27T05:15:47Z",
+ "generated_at_cairo": "الأحد 27 ديسمبر الساعة 07:15",
  "season": "",
  "gameweek": {
   "current": 17,
@@ -17,8 +17,8 @@
   "manager": "Shady Top 1",
   "bank": 1.5,
   "squad_value": 103.7,
-  "total_points": 814,
-  "event_points": 0,
+  "total_points": 877,
+  "event_points": 63,
   "picks_gameweek": 17,
   "active_chip": null
  },
@@ -213,7 +213,7 @@
    "total_points": 86,
    "form": 5.0,
    "points_per_game": 5.1,
-   "selected_by": 13.3,
+   "selected_by": 13.4,
    "status": "a",
    "news": "",
    "chance_of_playing": null,
@@ -386,7 +386,7 @@
    "team_id": 19,
    "club": "TOT",
    "club_name": "Spurs",
-   "price": 5.2,
+   "price": 5.1,
    "total_points": 84,
    "form": 3.5,
    "points_per_game": 5.2,
@@ -449,7 +449,7 @@
    "total_points": 100,
    "form": 8.2,
    "points_per_game": 5.9,
-   "selected_by": 25.7,
+   "selected_by": 25.9,
    "status": "a",
    "news": "",
    "chance_of_playing": null,
@@ -477,7 +477,7 @@
     }
    ],
    "ep_next": 8.2,
-   "minutes_season": 1484,
+   "minutes_season": 1495,
    "_current_gw": 17,
    "minutes_last6": [
     90,
@@ -485,9 +485,9 @@
     90,
     75,
     90,
-    75
+    84
    ],
-   "mins_last6_total": 510,
+   "mins_last6_total": 519,
    "points_last6": 49,
    "pick_position": 5,
    "is_captain": false,
@@ -622,11 +622,11 @@
    "team_id": 3,
    "club": "BOU",
    "club_name": "Bournemouth",
-   "price": 6.8,
+   "price": 6.7,
    "total_points": 86,
    "form": 3.3,
    "points_per_game": 5.1,
-   "selected_by": 31.1,
+   "selected_by": 31.0,
    "status": "a",
    "news": "",
    "chance_of_playing": null,
@@ -681,7 +681,7 @@
    "team_id": 6,
    "club": "CHE",
    "club_name": "Chelsea",
-   "price": 8.0,
+   "price": 8.1,
    "total_points": 76,
    "form": 3.2,
    "points_per_game": 4.8,
@@ -772,7 +772,7 @@
     }
    ],
    "ep_next": 9.0,
-   "minutes_season": 1502,
+   "minutes_season": 1519,
    "_current_gw": 17,
    "minutes_last6": [
     90,
@@ -780,9 +780,9 @@
     90,
     90,
     90,
-    75
+    90
    ],
-   "mins_last6_total": 525,
+   "mins_last6_total": 540,
    "points_last6": 54,
    "pick_position": 10,
    "is_captain": true,
@@ -803,7 +803,7 @@
    "total_points": 85,
    "form": 6.2,
    "points_per_game": 5.0,
-   "selected_by": 30.6,
+   "selected_by": 30.7,
    "status": "a",
    "news": "",
    "chance_of_playing": 100.0,
@@ -862,7 +862,7 @@
    "total_points": 92,
    "form": 6.0,
    "points_per_game": 5.8,
-   "selected_by": 29.4,
+   "selected_by": 29.6,
    "status": "a",
    "news": "",
    "chance_of_playing": null,
@@ -1011,10 +1011,10 @@
      "club": "NEW",
      "pos_id": 1,
      "price": 5.0,
-     "total_points": 55,
-     "form": 4.0,
-     "points_per_game": 3.2,
-     "minutes_season": 1513,
+     "total_points": 56,
+     "form": 4.2,
+     "points_per_game": 3.3,
+     "minutes_season": 1530,
      "next_fixtures": [
       {
        "gw": 18,
@@ -1032,7 +1032,7 @@
       }
      ],
      "extra_cost": -1.2,
-     "score": 3.9
+     "score": 4.07
     }
    ]
   },
@@ -1041,7 +1041,7 @@
    "out_name": "Rogers",
    "out_club": "CHE",
    "out_pos_id": 3,
-   "out_price": 8.0,
+   "out_price": 8.1,
    "out_proj": 3.6,
    "out_flag": "",
    "candidates": [
@@ -1050,7 +1050,7 @@
      "name": "Manzambi",
      "club": "AVL",
      "pos_id": 3,
-     "price": 6.2,
+     "price": 6.3,
      "total_points": 83,
      "form": 7.0,
      "points_per_game": 5.9,
@@ -1100,7 +1100,7 @@
        "kickoff": "2027-01-03T14:00:00Z"
       }
      ],
-     "extra_cost": -1.4,
+     "extra_cost": -1.5,
      "score": 5.11
     },
     {
@@ -1129,7 +1129,7 @@
        "kickoff": "2027-01-02T15:00:00Z"
       }
      ],
-     "extra_cost": 0.1,
+     "extra_cost": 0.0,
      "score": 4.96
     }
    ]
@@ -1139,7 +1139,7 @@
    "out_name": "Tavernier",
    "out_club": "BOU",
    "out_pos_id": 3,
-   "out_price": 6.8,
+   "out_price": 6.7,
    "out_proj": 3.75,
    "out_flag": "",
    "candidates": [
@@ -1148,7 +1148,7 @@
      "name": "Manzambi",
      "club": "AVL",
      "pos_id": 3,
-     "price": 6.2,
+     "price": 6.3,
      "total_points": 83,
      "form": 7.0,
      "points_per_game": 5.9,
@@ -1169,7 +1169,7 @@
        "kickoff": "2027-01-02T17:30:00Z"
       }
      ],
-     "extra_cost": -0.6,
+     "extra_cost": -0.4,
      "score": 5.19
     },
     {
@@ -1198,7 +1198,7 @@
        "kickoff": "2027-01-03T14:00:00Z"
       }
      ],
-     "extra_cost": -0.2,
+     "extra_cost": -0.1,
      "score": 5.11
     },
     {
@@ -1227,7 +1227,7 @@
        "kickoff": "2027-01-02T15:00:00Z"
       }
      ],
-     "extra_cost": 1.3,
+     "extra_cost": 1.4,
      "score": 4.96
     }
    ]

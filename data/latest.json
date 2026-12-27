@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T12:57:08Z",
- "generated_at_cairo": "الأحد 27 ديسمبر الساعة 14:57",
+ "generated_at": "2026-12-27T19:32:53Z",
+ "generated_at_cairo": "الأحد 27 ديسمبر الساعة 21:32",
  "season": "",
  "gameweek": {
   "current": 17,
@@ -92,9 +92,9 @@
    "club": "ARS",
    "club_name": "Arsenal",
    "price": 6.2,
-   "total_points": 72,
-   "form": 1.8,
-   "points_per_game": 4.5,
+   "total_points": 73,
+   "form": 2.0,
+   "points_per_game": 4.3,
    "selected_by": 42.8,
    "status": "a",
    "news": "",
@@ -122,8 +122,8 @@
      "kickoff": "2027-01-05T19:30:00Z"
     }
    ],
-   "ep_next": 1.8,
-   "minutes_season": 1419,
+   "ep_next": 2.0,
+   "minutes_season": 1448,
    "_current_gw": 17,
    "minutes_last6": [
     90,
@@ -131,14 +131,14 @@
     90,
     90,
     90,
-    0
+    29
    ],
-   "mins_last6_total": 450,
-   "points_last6": 11,
+   "mins_last6_total": 479,
+   "points_last6": 12,
    "pick_position": 12,
    "is_captain": false,
    "is_vice": false,
-   "proj": 2.38,
+   "proj": 2.5,
    "flag": ""
   },
   {
@@ -154,7 +154,7 @@
    "total_points": 115,
    "form": 6.5,
    "points_per_game": 6.8,
-   "selected_by": 55.9,
+   "selected_by": 56.0,
    "status": "a",
    "news": "",
    "chance_of_playing": null,
@@ -449,7 +449,7 @@
    "total_points": 100,
    "form": 8.2,
    "points_per_game": 5.9,
-   "selected_by": 26.0,
+   "selected_by": 26.4,
    "status": "a",
    "news": "",
    "chance_of_playing": null,
@@ -508,7 +508,7 @@
    "total_points": 69,
    "form": 6.7,
    "points_per_game": 4.1,
-   "selected_by": 6.3,
+   "selected_by": 6.4,
    "status": "a",
    "news": "",
    "chance_of_playing": null,
@@ -567,7 +567,7 @@
    "total_points": 103,
    "form": 4.8,
    "points_per_game": 6.1,
-   "selected_by": 50.1,
+   "selected_by": 50.0,
    "status": "a",
    "news": "",
    "chance_of_playing": null,
@@ -614,6 +614,65 @@
    "flag": ""
   },
   {
+   "id": 40,
+   "name": "Rogers",
+   "full_name": "Morgan Rogers",
+   "pos_id": 3,
+   "pos": "وسط",
+   "team_id": 6,
+   "club": "CHE",
+   "club_name": "Chelsea",
+   "price": 8.1,
+   "total_points": 81,
+   "form": 4.0,
+   "points_per_game": 4.8,
+   "selected_by": 42.9,
+   "status": "a",
+   "news": "",
+   "chance_of_playing": null,
+   "next_fixtures": [
+    {
+     "gw": 18,
+     "opponent": "IPS",
+     "home": false,
+     "difficulty": 2,
+     "kickoff": "2026-12-30T20:15:00Z"
+    },
+    {
+     "gw": 19,
+     "opponent": "NEW",
+     "home": true,
+     "difficulty": 3,
+     "kickoff": "2027-01-03T14:00:00Z"
+    },
+    {
+     "gw": 20,
+     "opponent": "CRY",
+     "home": false,
+     "difficulty": 2,
+     "kickoff": "2027-01-06T19:30:00Z"
+    }
+   ],
+   "ep_next": 4.0,
+   "minutes_season": 1510,
+   "_current_gw": 17,
+   "minutes_last6": [
+    90,
+    90,
+    90,
+    90,
+    90,
+    90
+   ],
+   "mins_last6_total": 540,
+   "points_last6": 24,
+   "pick_position": 6,
+   "is_captain": false,
+   "is_vice": true,
+   "proj": 4.27,
+   "flag": ""
+  },
+  {
    "id": 68,
    "name": "Tavernier",
    "full_name": "Marcus Tavernier",
@@ -626,7 +685,7 @@
    "total_points": 86,
    "form": 3.3,
    "points_per_game": 5.1,
-   "selected_by": 30.9,
+   "selected_by": 30.5,
    "status": "a",
    "news": "",
    "chance_of_playing": null,
@@ -670,65 +729,6 @@
    "is_captain": false,
    "is_vice": false,
    "proj": 3.75,
-   "flag": ""
-  },
-  {
-   "id": 40,
-   "name": "Rogers",
-   "full_name": "Morgan Rogers",
-   "pos_id": 3,
-   "pos": "وسط",
-   "team_id": 6,
-   "club": "CHE",
-   "club_name": "Chelsea",
-   "price": 8.1,
-   "total_points": 76,
-   "form": 3.2,
-   "points_per_game": 4.8,
-   "selected_by": 42.9,
-   "status": "a",
-   "news": "",
-   "chance_of_playing": null,
-   "next_fixtures": [
-    {
-     "gw": 18,
-     "opponent": "IPS",
-     "home": false,
-     "difficulty": 2,
-     "kickoff": "2026-12-30T20:15:00Z"
-    },
-    {
-     "gw": 19,
-     "opponent": "NEW",
-     "home": true,
-     "difficulty": 3,
-     "kickoff": "2027-01-03T14:00:00Z"
-    },
-    {
-     "gw": 20,
-     "opponent": "CRY",
-     "home": false,
-     "difficulty": 2,
-     "kickoff": "2027-01-06T19:30:00Z"
-    }
-   ],
-   "ep_next": 3.2,
-   "minutes_season": 1420,
-   "_current_gw": 17,
-   "minutes_last6": [
-    90,
-    90,
-    90,
-    90,
-    90,
-    0
-   ],
-   "mins_last6_total": 450,
-   "points_last6": 19,
-   "pick_position": 6,
-   "is_captain": false,
-   "is_vice": true,
-   "proj": 3.6,
    "flag": ""
   },
   {
@@ -803,7 +803,7 @@
    "total_points": 85,
    "form": 6.2,
    "points_per_game": 5.0,
-   "selected_by": 30.8,
+   "selected_by": 30.4,
    "status": "a",
    "news": "",
    "chance_of_playing": 100.0,
@@ -862,7 +862,7 @@
    "total_points": 92,
    "form": 6.0,
    "points_per_game": 5.8,
-   "selected_by": 29.7,
+   "selected_by": 29.6,
    "status": "a",
    "news": "",
    "chance_of_playing": null,
@@ -910,16 +910,16 @@
   }
  ],
  "lineup": {
-  "formation": "4-3-3",
+  "formation": "3-4-3",
   "starters": [
    109,
    115,
    60,
    334,
-   330,
    453,
    95,
    124,
+   40,
    411,
    346,
    166
@@ -928,11 +928,11 @@
   "vice": 453,
   "bench": [
    1,
+   330,
    112,
-   68,
-   40
+   68
   ],
-  "projected_points": 67.0,
+  "projected_points": 67.2,
   "captain_name": "Haaland",
   "vice_name": "Barnes",
   "current_captain_name": "Haaland"
@@ -944,7 +944,7 @@
    "out_club": "ARS",
    "out_pos_id": 1,
    "out_price": 6.2,
-   "out_proj": 2.38,
+   "out_proj": 2.5,
    "out_flag": "",
    "candidates": [
     {
@@ -1037,53 +1037,24 @@
    ]
   },
   {
-   "out_id": 40,
-   "out_name": "Rogers",
-   "out_club": "CHE",
+   "out_id": 68,
+   "out_name": "Tavernier",
+   "out_club": "BOU",
    "out_pos_id": 3,
-   "out_price": 8.1,
-   "out_proj": 3.6,
+   "out_price": 6.7,
+   "out_proj": 3.75,
    "out_flag": "",
    "candidates": [
-    {
-     "id": 53,
-     "name": "Manzambi",
-     "club": "AVL",
-     "pos_id": 3,
-     "price": 6.3,
-     "total_points": 83,
-     "form": 7.0,
-     "points_per_game": 5.9,
-     "minutes_season": 961,
-     "next_fixtures": [
-      {
-       "gw": 18,
-       "opponent": "LIV",
-       "home": true,
-       "difficulty": 4,
-       "kickoff": "2026-12-30T20:15:00Z"
-      },
-      {
-       "gw": 19,
-       "opponent": "BOU",
-       "home": false,
-       "difficulty": 3,
-       "kickoff": "2027-01-02T17:30:00Z"
-      }
-     ],
-     "extra_cost": -1.8,
-     "score": 5.19
-    },
     {
      "id": 156,
      "name": "Neto",
      "club": "CHE",
      "pos_id": 3,
      "price": 6.6,
-     "total_points": 73,
-     "form": 5.2,
-     "points_per_game": 4.6,
-     "minutes_season": 1206,
+     "total_points": 75,
+     "form": 5.5,
+     "points_per_game": 4.4,
+     "minutes_season": 1296,
      "next_fixtures": [
       {
        "gw": 18,
@@ -1100,49 +1071,9 @@
        "kickoff": "2027-01-03T14:00:00Z"
       }
      ],
-     "extra_cost": -1.5,
-     "score": 5.11
+     "extra_cost": -0.1,
+     "score": 5.21
     },
-    {
-     "id": 366,
-     "name": "Wirtz",
-     "club": "LIV",
-     "pos_id": 3,
-     "price": 8.1,
-     "total_points": 89,
-     "form": 4.8,
-     "points_per_game": 5.2,
-     "minutes_season": 1340,
-     "next_fixtures": [
-      {
-       "gw": 18,
-       "opponent": "AVL",
-       "home": false,
-       "difficulty": 3,
-       "kickoff": "2026-12-30T20:15:00Z"
-      },
-      {
-       "gw": 19,
-       "opponent": "COV",
-       "home": true,
-       "difficulty": 2,
-       "kickoff": "2027-01-02T15:00:00Z"
-      }
-     ],
-     "extra_cost": 0.0,
-     "score": 4.96
-    }
-   ]
-  },
-  {
-   "out_id": 68,
-   "out_name": "Tavernier",
-   "out_club": "BOU",
-   "out_pos_id": 3,
-   "out_price": 6.7,
-   "out_proj": 3.75,
-   "out_flag": "",
-   "candidates": [
     {
      "id": 53,
      "name": "Manzambi",
@@ -1173,35 +1104,6 @@
      "score": 5.19
     },
     {
-     "id": 156,
-     "name": "Neto",
-     "club": "CHE",
-     "pos_id": 3,
-     "price": 6.6,
-     "total_points": 73,
-     "form": 5.2,
-     "points_per_game": 4.6,
-     "minutes_season": 1206,
-     "next_fixtures": [
-      {
-       "gw": 18,
-       "opponent": "IPS",
-       "home": false,
-       "difficulty": 2,
-       "kickoff": "2026-12-30T20:15:00Z"
-      },
-      {
-       "gw": 19,
-       "opponent": "NEW",
-       "home": true,
-       "difficulty": 3,
-       "kickoff": "2027-01-03T14:00:00Z"
-      }
-     ],
-     "extra_cost": -0.1,
-     "score": 5.11
-    },
-    {
      "id": 366,
      "name": "Wirtz",
      "club": "LIV",
@@ -1229,6 +1131,104 @@
      ],
      "extra_cost": 1.4,
      "score": 4.96
+    }
+   ]
+  },
+  {
+   "out_id": 112,
+   "out_name": "Van Hecke",
+   "out_club": "TOT",
+   "out_pos_id": 2,
+   "out_price": 5.1,
+   "out_proj": 3.78,
+   "out_flag": "",
+   "candidates": [
+    {
+     "id": 449,
+     "name": "Hall",
+     "club": "NEW",
+     "pos_id": 2,
+     "price": 5.2,
+     "total_points": 79,
+     "form": 5.3,
+     "points_per_game": 4.6,
+     "minutes_season": 1529,
+     "next_fixtures": [
+      {
+       "gw": 18,
+       "opponent": "NFO",
+       "home": true,
+       "difficulty": 2,
+       "kickoff": "2026-12-30T19:30:00Z"
+      },
+      {
+       "gw": 19,
+       "opponent": "CHE",
+       "home": false,
+       "difficulty": 4,
+       "kickoff": "2027-01-03T14:00:00Z"
+      }
+     ],
+     "extra_cost": 0.1,
+     "score": 5.33
+    },
+    {
+     "id": 539,
+     "name": "O'Nien",
+     "club": "SUN",
+     "pos_id": 2,
+     "price": 3.9,
+     "total_points": 59,
+     "form": 5.5,
+     "points_per_game": 4.9,
+     "minutes_season": 997,
+     "next_fixtures": [
+      {
+       "gw": 18,
+       "opponent": "MUN",
+       "home": false,
+       "difficulty": 3,
+       "kickoff": "2026-12-30T19:30:00Z"
+      },
+      {
+       "gw": 19,
+       "opponent": "HUL",
+       "home": true,
+       "difficulty": 3,
+       "kickoff": "2027-01-02T15:00:00Z"
+      }
+     ],
+     "extra_cost": -1.2,
+     "score": 5.26
+    },
+    {
+     "id": 534,
+     "name": "Hume",
+     "club": "SUN",
+     "pos_id": 2,
+     "price": 4.2,
+     "total_points": 67,
+     "form": 5.8,
+     "points_per_game": 4.2,
+     "minutes_season": 1270,
+     "next_fixtures": [
+      {
+       "gw": 18,
+       "opponent": "MUN",
+       "home": false,
+       "difficulty": 3,
+       "kickoff": "2026-12-30T19:30:00Z"
+      },
+      {
+       "gw": 19,
+       "opponent": "HUL",
+       "home": true,
+       "difficulty": 3,
+       "kickoff": "2027-01-02T15:00:00Z"
+      }
+     ],
+     "extra_cost": -0.9,
+     "score": 5.16
     }
    ]
   }

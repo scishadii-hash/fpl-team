@@ -1,13 +1,13 @@
 {
- "generated_at": "2027-01-01T17:14:19Z",
- "generated_at_cairo": "الجمعة 1 يناير الساعة 19:14",
+ "generated_at": "2027-01-01T23:26:36Z",
+ "generated_at_cairo": "السبت 2 يناير الساعة 01:26",
  "season": "",
  "gameweek": {
-  "current": 18,
-  "target": 19,
-  "target_name": "Gameweek 19",
-  "deadline": "2027-01-01T18:30:00Z",
-  "deadline_cairo": "الجمعة 1 يناير الساعة 20:30",
+  "current": 19,
+  "target": 20,
+  "target_name": "Gameweek 20",
+  "deadline": "2027-01-05T18:00:00Z",
+  "deadline_cairo": "الثلاثاء 5 يناير الساعة 20:00",
   "deadline_passed": false,
   "finished": false
  },
@@ -16,56 +16,56 @@
   "team_name": "Shady's Team",
   "manager": "Shady Top 1",
   "bank": 2.3,
-  "squad_value": 103.6,
+  "squad_value": 104.1,
   "total_points": 949,
-  "event_points": 67,
-  "picks_gameweek": 18,
-  "active_chip": "bboost"
+  "event_points": 16,
+  "picks_gameweek": 19,
+  "active_chip": "freehit"
  },
  "squad": [
   {
-   "id": 109,
-   "name": "Verbruggen",
-   "full_name": "Bart Verbruggen",
+   "id": 385,
+   "name": "Trafford",
+   "full_name": "James Trafford",
    "pos_id": 1,
    "pos": "حارس",
-   "team_id": 5,
-   "club": "BHA",
-   "club_name": "Brighton",
-   "price": 5.0,
-   "total_points": 99,
-   "form": 6.3,
-   "points_per_game": 5.5,
-   "selected_by": 28.6,
+   "team_id": 13,
+   "club": "LEE",
+   "club_name": "Leeds",
+   "price": 5.3,
+   "total_points": 93,
+   "form": 4.8,
+   "points_per_game": 4.9,
+   "selected_by": 12.3,
    "status": "a",
    "news": "",
    "chance_of_playing": null,
    "next_fixtures": [
     {
-     "gw": 19,
-     "opponent": "MUN",
-     "home": true,
-     "difficulty": 2,
-     "kickoff": "2027-01-02T12:30:00Z"
-    },
-    {
      "gw": 20,
-     "opponent": "BOU",
+     "opponent": "MCI",
      "home": true,
-     "difficulty": 3,
-     "kickoff": "2027-01-05T19:30:00Z"
+     "difficulty": 4,
+     "kickoff": "2027-01-06T20:15:00Z"
     },
     {
      "gw": 21,
-     "opponent": "BRE",
+     "opponent": "TOT",
      "home": false,
-     "difficulty": 4,
-     "kickoff": "2027-01-18T20:00:00Z"
+     "difficulty": 3,
+     "kickoff": "2027-01-17T16:30:00Z"
+    },
+    {
+     "gw": 22,
+     "opponent": "CHE",
+     "home": true,
+     "difficulty": 3,
+     "kickoff": "2027-01-25T20:00:00Z"
     }
    ],
-   "ep_next": 6.3,
-   "minutes_season": 1620,
-   "_current_gw": 18,
+   "ep_next": 4.8,
+   "minutes_season": 1710,
+   "_current_gw": 19,
    "minutes_last6": [
     90,
     90,
@@ -75,70 +75,70 @@
     90
    ],
    "mins_last6_total": 540,
-   "points_last6": 38,
+   "points_last6": 29,
    "pick_position": 1,
    "is_captain": false,
    "is_vice": false,
-   "proj": 6.53,
+   "proj": 4.77,
    "flag": ""
   },
   {
-   "id": 1,
-   "name": "Raya",
-   "full_name": "David Raya Martín",
+   "id": 110,
+   "name": "Rushworth",
+   "full_name": "Carl Rushworth",
    "pos_id": 1,
    "pos": "حارس",
-   "team_id": 1,
-   "club": "ARS",
-   "club_name": "Arsenal",
-   "price": 6.2,
-   "total_points": 76,
-   "form": 2.2,
-   "points_per_game": 4.2,
-   "selected_by": 43.1,
+   "team_id": 7,
+   "club": "COV",
+   "club_name": "Coventry City",
+   "price": 4.4,
+   "total_points": 45,
+   "form": 1.5,
+   "points_per_game": 2.5,
+   "selected_by": 0.8,
    "status": "a",
    "news": "",
-   "chance_of_playing": 100.0,
+   "chance_of_playing": null,
    "next_fixtures": [
     {
-     "gw": 19,
-     "opponent": "IPS",
-     "home": true,
-     "difficulty": 2,
-     "kickoff": "2027-01-02T15:00:00Z"
-    },
-    {
      "gw": 20,
-     "opponent": "BRE",
-     "home": true,
-     "difficulty": 3,
-     "kickoff": "2027-01-05T19:30:00Z"
+     "opponent": "IPS",
+     "home": false,
+     "difficulty": 2,
+     "kickoff": "2027-01-06T19:30:00Z"
     },
     {
      "gw": 21,
-     "opponent": "HUL",
+     "opponent": "EVE",
+     "home": true,
+     "difficulty": 3,
+     "kickoff": "2027-01-16T12:30:00Z"
+    },
+    {
+     "gw": 22,
+     "opponent": "SUN",
      "home": false,
      "difficulty": 3,
-     "kickoff": "2027-01-16T15:00:00Z"
+     "kickoff": "2027-01-24T14:00:00Z"
     }
    ],
-   "ep_next": 2.2,
-   "minutes_season": 1599,
-   "_current_gw": 18,
+   "ep_next": 1.5,
+   "minutes_season": 1620,
+   "_current_gw": 19,
    "minutes_last6": [
     90,
     90,
     90,
     90,
     90,
-    90
+    0
    ],
-   "mins_last6_total": 540,
-   "points_last6": 13,
+   "mins_last6_total": 450,
+   "points_last6": 9,
    "pick_position": 12,
    "is_captain": false,
    "is_vice": false,
-   "proj": 2.73,
+   "proj": 1.74,
    "flag": ""
   },
   {
@@ -152,20 +152,13 @@
    "club_name": "Brighton",
    "price": 5.9,
    "total_points": 117,
-   "form": 6.5,
+   "form": 5.7,
    "points_per_game": 6.5,
-   "selected_by": 56.7,
+   "selected_by": 57.4,
    "status": "a",
    "news": "",
    "chance_of_playing": null,
    "next_fixtures": [
-    {
-     "gw": 19,
-     "opponent": "MUN",
-     "home": true,
-     "difficulty": 2,
-     "kickoff": "2027-01-02T12:30:00Z"
-    },
     {
      "gw": 20,
      "opponent": "BOU",
@@ -179,262 +172,269 @@
      "home": false,
      "difficulty": 4,
      "kickoff": "2027-01-18T20:00:00Z"
+    },
+    {
+     "gw": 22,
+     "opponent": "MCI",
+     "home": true,
+     "difficulty": 4,
+     "kickoff": "2027-01-23T20:00:00Z"
     }
    ],
-   "ep_next": 6.5,
+   "ep_next": 5.7,
    "minutes_season": 1461,
-   "_current_gw": 18,
+   "_current_gw": 19,
    "minutes_last6": [
-    69,
     67,
     90,
     86,
     80,
-    67
+    67,
+    0
    ],
-   "mins_last6_total": 459,
-   "points_last6": 39,
+   "mins_last6_total": 390,
+   "points_last6": 34,
    "pick_position": 2,
    "is_captain": false,
    "is_vice": false,
-   "proj": 6.9,
+   "proj": 6.02,
    "flag": ""
   },
   {
-   "id": 334,
-   "name": "Muharemović",
-   "full_name": "Tarik Muharemović",
+   "id": 598,
+   "name": "Elvedi",
+   "full_name": "Nico Elvedi",
    "pos_id": 2,
    "pos": "دفاع",
    "team_id": 13,
    "club": "LEE",
    "club_name": "Leeds",
-   "price": 5.6,
-   "total_points": 92,
-   "form": 4.3,
-   "points_per_game": 5.1,
-   "selected_by": 18.0,
+   "price": 4.6,
+   "total_points": 77,
+   "form": 6.3,
+   "points_per_game": 4.5,
+   "selected_by": 2.4,
+   "status": "a",
+   "news": "",
+   "chance_of_playing": 100.0,
+   "next_fixtures": [
+    {
+     "gw": 20,
+     "opponent": "MCI",
+     "home": true,
+     "difficulty": 4,
+     "kickoff": "2027-01-06T20:15:00Z"
+    },
+    {
+     "gw": 21,
+     "opponent": "TOT",
+     "home": false,
+     "difficulty": 3,
+     "kickoff": "2027-01-17T16:30:00Z"
+    },
+    {
+     "gw": 22,
+     "opponent": "CHE",
+     "home": true,
+     "difficulty": 3,
+     "kickoff": "2027-01-25T20:00:00Z"
+    }
+   ],
+   "ep_next": 6.3,
+   "minutes_season": 1466,
+   "_current_gw": 19,
+   "minutes_last6": [
+    90,
+    90,
+    90,
+    90,
+    78,
+    90
+   ],
+   "mins_last6_total": 528,
+   "points_last6": 38,
+   "pick_position": 4,
+   "is_captain": false,
+   "is_vice": false,
+   "proj": 5.9,
+   "flag": ""
+  },
+  {
+   "id": 534,
+   "name": "Hume",
+   "full_name": "Trai Hume",
+   "pos_id": 2,
+   "pos": "دفاع",
+   "team_id": 20,
+   "club": "SUN",
+   "club_name": "Sunderland",
+   "price": 4.2,
+   "total_points": 68,
+   "form": 5.3,
+   "points_per_game": 4.0,
+   "selected_by": 4.3,
    "status": "a",
    "news": "",
    "chance_of_playing": null,
    "next_fixtures": [
     {
-     "gw": 19,
-     "opponent": "EVE",
-     "home": true,
-     "difficulty": 3,
-     "kickoff": "2027-01-01T20:00:00Z"
-    },
-    {
      "gw": 20,
-     "opponent": "MCI",
+     "opponent": "LIV",
      "home": true,
      "difficulty": 4,
-     "kickoff": "2027-01-06T20:15:00Z"
+     "kickoff": "2027-01-05T20:15:00Z"
     },
     {
      "gw": 21,
-     "opponent": "TOT",
+     "opponent": "CHE",
      "home": false,
-     "difficulty": 3,
-     "kickoff": "2027-01-17T16:30:00Z"
-    }
-   ],
-   "ep_next": 4.3,
-   "minutes_season": 1620,
-   "_current_gw": 18,
-   "minutes_last6": [
-    90,
-    90,
-    90,
-    90,
-    90,
-    90
-   ],
-   "mins_last6_total": 540,
-   "points_last6": 26,
-   "pick_position": 4,
-   "is_captain": false,
-   "is_vice": false,
-   "proj": 4.59,
-   "flag": ""
-  },
-  {
-   "id": 330,
-   "name": "Bogle",
-   "full_name": "Jayden Bogle",
-   "pos_id": 2,
-   "pos": "دفاع",
-   "team_id": 13,
-   "club": "LEE",
-   "club_name": "Leeds",
-   "price": 5.0,
-   "total_points": 91,
-   "form": 4.0,
-   "points_per_game": 5.4,
-   "selected_by": 13.4,
-   "status": "a",
-   "news": "",
-   "chance_of_playing": 100.0,
-   "next_fixtures": [
-    {
-     "gw": 19,
-     "opponent": "EVE",
-     "home": true,
-     "difficulty": 3,
-     "kickoff": "2027-01-01T20:00:00Z"
-    },
-    {
-     "gw": 20,
-     "opponent": "MCI",
-     "home": true,
-     "difficulty": 4,
-     "kickoff": "2027-01-06T20:15:00Z"
-    },
-    {
-     "gw": 21,
-     "opponent": "TOT",
-     "home": false,
-     "difficulty": 3,
-     "kickoff": "2027-01-17T16:30:00Z"
-    }
-   ],
-   "ep_next": 4.0,
-   "minutes_season": 1435,
-   "_current_gw": 18,
-   "minutes_last6": [
-    0,
-    90,
-    90,
-    90,
-    90,
-    90
-   ],
-   "mins_last6_total": 450,
-   "points_last6": 24,
-   "pick_position": 15,
-   "is_captain": false,
-   "is_vice": false,
-   "proj": 4.39,
-   "flag": ""
-  },
-  {
-   "id": 279,
-   "name": "Ajayi",
-   "full_name": "Semi Ajayi",
-   "pos_id": 2,
-   "pos": "دفاع",
-   "team_id": 11,
-   "club": "HUL",
-   "club_name": "Hull City",
-   "price": 4.2,
-   "total_points": 76,
-   "form": 4.2,
-   "points_per_game": 4.2,
-   "selected_by": 12.5,
-   "status": "a",
-   "news": "",
-   "chance_of_playing": 100.0,
-   "next_fixtures": [
-    {
-     "gw": 19,
-     "opponent": "SUN",
-     "home": false,
-     "difficulty": 3,
-     "kickoff": "2027-01-02T15:00:00Z"
-    },
-    {
-     "gw": 20,
-     "opponent": "NFO",
-     "home": false,
-     "difficulty": 3,
-     "kickoff": "2027-01-05T19:30:00Z"
-    },
-    {
-     "gw": 21,
-     "opponent": "ARS",
-     "home": true,
      "difficulty": 4,
      "kickoff": "2027-01-16T15:00:00Z"
+    },
+    {
+     "gw": 22,
+     "opponent": "COV",
+     "home": true,
+     "difficulty": 2,
+     "kickoff": "2027-01-24T14:00:00Z"
     }
    ],
-   "ep_next": 4.2,
-   "minutes_season": 1571,
-   "_current_gw": 18,
+   "ep_next": 5.3,
+   "minutes_season": 1360,
+   "_current_gw": 19,
    "minutes_last6": [
     90,
     90,
     90,
     90,
     90,
-    90
+    0
    ],
-   "mins_last6_total": 540,
-   "points_last6": 25,
+   "mins_last6_total": 450,
+   "points_last6": 32,
    "pick_position": 14,
    "is_captain": false,
    "is_vice": false,
-   "proj": 4.19,
+   "proj": 5.01,
    "flag": ""
   },
   {
-   "id": 60,
-   "name": "Hill",
-   "full_name": "James Hill",
+   "id": 539,
+   "name": "O'Nien",
+   "full_name": "Luke O'Nien",
    "pos_id": 2,
    "pos": "دفاع",
-   "team_id": 3,
-   "club": "BOU",
-   "club_name": "Bournemouth",
-   "price": 6.0,
-   "total_points": 86,
-   "form": 4.3,
-   "points_per_game": 4.8,
-   "selected_by": 10.1,
-   "status": "d",
-   "news": "Head injury - 75% chance of playing",
-   "chance_of_playing": 75.0,
+   "team_id": 20,
+   "club": "SUN",
+   "club_name": "Sunderland",
+   "price": 3.9,
+   "total_points": 59,
+   "form": 4.5,
+   "points_per_game": 4.5,
+   "selected_by": 3.5,
+   "status": "a",
+   "news": "",
+   "chance_of_playing": null,
    "next_fixtures": [
     {
-     "gw": 19,
-     "opponent": "AVL",
-     "home": true,
-     "difficulty": 3,
-     "kickoff": "2027-01-02T17:30:00Z"
-    },
-    {
      "gw": 20,
-     "opponent": "BHA",
-     "home": false,
+     "opponent": "LIV",
+     "home": true,
      "difficulty": 4,
-     "kickoff": "2027-01-05T19:30:00Z"
+     "kickoff": "2027-01-05T20:15:00Z"
     },
     {
      "gw": 21,
-     "opponent": "IPS",
+     "opponent": "CHE",
+     "home": false,
+     "difficulty": 4,
+     "kickoff": "2027-01-16T15:00:00Z"
+    },
+    {
+     "gw": 22,
+     "opponent": "COV",
      "home": true,
      "difficulty": 2,
-     "kickoff": "2027-01-17T14:00:00Z"
+     "kickoff": "2027-01-24T14:00:00Z"
     }
    ],
-   "ep_next": 3.2,
-   "minutes_season": 1574,
-   "_current_gw": 18,
+   "ep_next": 4.5,
+   "minutes_season": 1087,
+   "_current_gw": 19,
    "minutes_last6": [
     90,
     90,
     90,
     90,
     90,
-    44
+    0
    ],
-   "mins_last6_total": 494,
-   "points_last6": 26,
+   "mins_last6_total": 450,
+   "points_last6": 27,
+   "pick_position": 15,
+   "is_captain": false,
+   "is_vice": false,
+   "proj": 4.45,
+   "flag": ""
+  },
+  {
+   "id": 4,
+   "name": "Gabriel",
+   "full_name": "Gabriel dos Santos Magalhães",
+   "pos_id": 2,
+   "pos": "دفاع",
+   "team_id": 1,
+   "club": "ARS",
+   "club_name": "Arsenal",
+   "price": 8.4,
+   "total_points": 89,
+   "form": 3.2,
+   "points_per_game": 4.9,
+   "selected_by": 31.0,
+   "status": "a",
+   "news": "",
+   "chance_of_playing": null,
+   "next_fixtures": [
+    {
+     "gw": 20,
+     "opponent": "BRE",
+     "home": true,
+     "difficulty": 3,
+     "kickoff": "2027-01-05T19:30:00Z"
+    },
+    {
+     "gw": 21,
+     "opponent": "HUL",
+     "home": false,
+     "difficulty": 3,
+     "kickoff": "2027-01-16T15:00:00Z"
+    },
+    {
+     "gw": 22,
+     "opponent": "NEW",
+     "home": true,
+     "difficulty": 3,
+     "kickoff": "2027-01-23T17:30:00Z"
+    }
+   ],
+   "ep_next": 3.2,
+   "minutes_season": 1620,
+   "_current_gw": 19,
+   "minutes_last6": [
+    90,
+    90,
+    90,
+    90,
+    90,
+    0
+   ],
+   "mins_last6_total": 450,
+   "points_last6": 19,
    "pick_position": 3,
    "is_captain": false,
    "is_vice": false,
-   "proj": 3.19,
-   "flag": "مشكوك فيه"
+   "proj": 3.62,
+   "flag": ""
   },
   {
    "id": 453,
@@ -447,20 +447,13 @@
    "club_name": "Newcastle",
    "price": 6.8,
    "total_points": 115,
-   "form": 9.2,
+   "form": 6.7,
    "points_per_game": 6.4,
-   "selected_by": 30.4,
+   "selected_by": 31.4,
    "status": "a",
    "news": "",
    "chance_of_playing": null,
    "next_fixtures": [
-    {
-     "gw": 19,
-     "opponent": "CHE",
-     "home": false,
-     "difficulty": 4,
-     "kickoff": "2027-01-03T14:00:00Z"
-    },
     {
      "gw": 20,
      "opponent": "MUN",
@@ -474,84 +467,32 @@
      "home": true,
      "difficulty": 2,
      "kickoff": "2027-01-16T15:00:00Z"
+    },
+    {
+     "gw": 22,
+     "opponent": "ARS",
+     "home": false,
+     "difficulty": 5,
+     "kickoff": "2027-01-23T17:30:00Z"
     }
    ],
-   "ep_next": 9.2,
+   "ep_next": 6.7,
    "minutes_season": 1585,
-   "_current_gw": 18,
+   "_current_gw": 19,
    "minutes_last6": [
-    90,
     90,
     75,
     90,
     84,
-    90
+    90,
+    0
    ],
-   "mins_last6_total": 519,
-   "points_last6": 55,
-   "pick_position": 5,
+   "mins_last6_total": 429,
+   "points_last6": 40,
+   "pick_position": 13,
    "is_captain": false,
    "is_vice": false,
-   "proj": 8.32,
-   "flag": ""
-  },
-  {
-   "id": 40,
-   "name": "Rogers",
-   "full_name": "Morgan Rogers",
-   "pos_id": 3,
-   "pos": "وسط",
-   "team_id": 6,
-   "club": "CHE",
-   "club_name": "Chelsea",
-   "price": 8.2,
-   "total_points": 97,
-   "form": 6.3,
-   "points_per_game": 5.4,
-   "selected_by": 45.1,
-   "status": "a",
-   "news": "",
-   "chance_of_playing": null,
-   "next_fixtures": [
-    {
-     "gw": 19,
-     "opponent": "NEW",
-     "home": true,
-     "difficulty": 3,
-     "kickoff": "2027-01-03T14:00:00Z"
-    },
-    {
-     "gw": 20,
-     "opponent": "CRY",
-     "home": false,
-     "difficulty": 2,
-     "kickoff": "2027-01-06T19:30:00Z"
-    },
-    {
-     "gw": 21,
-     "opponent": "SUN",
-     "home": true,
-     "difficulty": 2,
-     "kickoff": "2027-01-16T15:00:00Z"
-    }
-   ],
-   "ep_next": 6.3,
-   "minutes_season": 1600,
-   "_current_gw": 18,
-   "minutes_last6": [
-    90,
-    90,
-    90,
-    90,
-    90,
-    90
-   ],
-   "mins_last6_total": 540,
-   "points_last6": 38,
-   "pick_position": 6,
-   "is_captain": false,
-   "is_vice": true,
-   "proj": 6.32,
+   "proj": 6.64,
    "flag": ""
   },
   {
@@ -565,20 +506,13 @@
    "club_name": "Brighton",
    "price": 6.4,
    "total_points": 108,
-   "form": 5.3,
+   "form": 4.8,
    "points_per_game": 6.0,
-   "selected_by": 48.6,
+   "selected_by": 49.5,
    "status": "a",
    "news": "",
    "chance_of_playing": null,
    "next_fixtures": [
-    {
-     "gw": 19,
-     "opponent": "MUN",
-     "home": true,
-     "difficulty": 2,
-     "kickoff": "2027-01-02T12:30:00Z"
-    },
     {
      "gw": 20,
      "opponent": "BOU",
@@ -592,202 +526,209 @@
      "home": false,
      "difficulty": 4,
      "kickoff": "2027-01-18T20:00:00Z"
+    },
+    {
+     "gw": 22,
+     "opponent": "MCI",
+     "home": true,
+     "difficulty": 4,
+     "kickoff": "2027-01-23T20:00:00Z"
     }
    ],
-   "ep_next": 5.3,
+   "ep_next": 4.8,
    "minutes_season": 1600,
-   "_current_gw": 18,
+   "_current_gw": 19,
    "minutes_last6": [
     90,
     90,
     90,
     90,
     90,
-    90
+    0
    ],
-   "mins_last6_total": 540,
-   "points_last6": 32,
+   "mins_last6_total": 450,
+   "points_last6": 29,
    "pick_position": 7,
    "is_captain": false,
    "is_vice": false,
-   "proj": 5.77,
+   "proj": 5.18,
    "flag": ""
   },
   {
-   "id": 95,
-   "name": "O.Dango",
-   "full_name": "Dango Ouattara",
+   "id": 15,
+   "name": "Ødegaard",
+   "full_name": "Martin Ødegaard",
    "pos_id": 3,
    "pos": "وسط",
-   "team_id": 4,
-   "club": "BRE",
-   "club_name": "Brentford",
-   "price": 6.4,
-   "total_points": 70,
-   "form": 4.5,
-   "points_per_game": 3.9,
-   "selected_by": 5.0,
+   "team_id": 1,
+   "club": "ARS",
+   "club_name": "Arsenal",
+   "price": 6.9,
+   "total_points": 87,
+   "form": 4.8,
+   "points_per_game": 4.8,
+   "selected_by": 22.9,
    "status": "a",
    "news": "",
    "chance_of_playing": null,
    "next_fixtures": [
-    {
-     "gw": 19,
-     "opponent": "CRY",
-     "home": true,
-     "difficulty": 2,
-     "kickoff": "2027-01-02T15:00:00Z"
-    },
     {
      "gw": 20,
-     "opponent": "ARS",
-     "home": false,
-     "difficulty": 5,
-     "kickoff": "2027-01-05T19:30:00Z"
-    },
-    {
-     "gw": 21,
-     "opponent": "BHA",
-     "home": true,
-     "difficulty": 4,
-     "kickoff": "2027-01-18T20:00:00Z"
-    }
-   ],
-   "ep_next": 4.5,
-   "minutes_season": 968,
-   "_current_gw": 18,
-   "minutes_last6": [
-    90,
-    90,
-    60,
-    62,
-    58,
-    17
-   ],
-   "mins_last6_total": 377,
-   "points_last6": 27,
-   "pick_position": 8,
-   "is_captain": false,
-   "is_vice": false,
-   "proj": 4.65,
-   "flag": ""
-  },
-  {
-   "id": 68,
-   "name": "Tavernier",
-   "full_name": "Marcus Tavernier",
-   "pos_id": 3,
-   "pos": "وسط",
-   "team_id": 3,
-   "club": "BOU",
-   "club_name": "Bournemouth",
-   "price": 6.6,
-   "total_points": 87,
-   "form": 1.8,
-   "points_per_game": 4.8,
-   "selected_by": 21.1,
-   "status": "a",
-   "news": "",
-   "chance_of_playing": null,
-   "next_fixtures": [
-    {
-     "gw": 19,
-     "opponent": "AVL",
+     "opponent": "BRE",
      "home": true,
      "difficulty": 3,
-     "kickoff": "2027-01-02T17:30:00Z"
-    },
-    {
-     "gw": 20,
-     "opponent": "BHA",
-     "home": false,
-     "difficulty": 4,
      "kickoff": "2027-01-05T19:30:00Z"
     },
     {
      "gw": 21,
-     "opponent": "IPS",
+     "opponent": "HUL",
+     "home": false,
+     "difficulty": 3,
+     "kickoff": "2027-01-16T15:00:00Z"
+    },
+    {
+     "gw": 22,
+     "opponent": "NEW",
      "home": true,
-     "difficulty": 2,
-     "kickoff": "2027-01-17T14:00:00Z"
+     "difficulty": 3,
+     "kickoff": "2027-01-23T17:30:00Z"
     }
    ],
-   "ep_next": 1.8,
-   "minutes_season": 1391,
-   "_current_gw": 18,
+   "ep_next": 4.8,
+   "minutes_season": 1473,
+   "_current_gw": 19,
    "minutes_last6": [
-    28,
-    75,
-    71,
-    80,
+    61,
     90,
-    27
+    82,
+    90,
+    90,
+    0
    ],
-   "mins_last6_total": 371,
-   "points_last6": 11,
-   "pick_position": 13,
+   "mins_last6_total": 413,
+   "points_last6": 29,
+   "pick_position": 6,
    "is_captain": false,
    "is_vice": false,
-   "proj": 2.44,
+   "proj": 4.95,
    "flag": ""
   },
   {
-   "id": 411,
-   "name": "Haaland",
-   "full_name": "Erling Haaland",
-   "pos_id": 4,
-   "pos": "هجوم",
-   "team_id": 15,
-   "club": "MCI",
-   "club_name": "Man City",
-   "price": 15.9,
-   "total_points": 128,
-   "form": 7.8,
-   "points_per_game": 7.1,
-   "selected_by": 78.5,
+   "id": 366,
+   "name": "Wirtz",
+   "full_name": "Florian Wirtz",
+   "pos_id": 3,
+   "pos": "وسط",
+   "team_id": 14,
+   "club": "LIV",
+   "club_name": "Liverpool",
+   "price": 8.1,
+   "total_points": 105,
+   "form": 4.7,
+   "points_per_game": 5.8,
+   "selected_by": 39.2,
    "status": "a",
    "news": "",
    "chance_of_playing": 100.0,
    "next_fixtures": [
     {
-     "gw": 19,
-     "opponent": "TOT",
-     "home": true,
-     "difficulty": 3,
-     "kickoff": "2027-01-03T16:30:00Z"
-    },
-    {
      "gw": 20,
-     "opponent": "LEE",
+     "opponent": "SUN",
      "home": false,
-     "difficulty": 4,
-     "kickoff": "2027-01-06T20:15:00Z"
+     "difficulty": 3,
+     "kickoff": "2027-01-05T20:15:00Z"
     },
     {
      "gw": 21,
-     "opponent": "NFO",
+     "opponent": "CRY",
      "home": true,
      "difficulty": 2,
      "kickoff": "2027-01-16T15:00:00Z"
+    },
+    {
+     "gw": 22,
+     "opponent": "MUN",
+     "home": false,
+     "difficulty": 3,
+     "kickoff": "2027-01-24T16:30:00Z"
     }
    ],
-   "ep_next": 7.8,
-   "minutes_season": 1609,
-   "_current_gw": 18,
+   "ep_next": 4.7,
+   "minutes_season": 1430,
+   "_current_gw": 19,
+   "minutes_last6": [
+    82,
+    90,
+    90,
+    19,
+    90,
+    0
+   ],
+   "mins_last6_total": 371,
+   "points_last6": 28,
+   "pick_position": 8,
+   "is_captain": false,
+   "is_vice": true,
+   "proj": 4.9,
+   "flag": ""
+  },
+  {
+   "id": 368,
+   "name": "Szoboszlai",
+   "full_name": "Dominik Szoboszlai",
+   "pos_id": 3,
+   "pos": "وسط",
+   "team_id": 14,
+   "club": "LIV",
+   "club_name": "Liverpool",
+   "price": 6.9,
+   "total_points": 78,
+   "form": 4.7,
+   "points_per_game": 4.9,
+   "selected_by": 17.9,
+   "status": "a",
+   "news": "",
+   "chance_of_playing": 100.0,
+   "next_fixtures": [
+    {
+     "gw": 20,
+     "opponent": "SUN",
+     "home": false,
+     "difficulty": 3,
+     "kickoff": "2027-01-05T20:15:00Z"
+    },
+    {
+     "gw": 21,
+     "opponent": "CRY",
+     "home": true,
+     "difficulty": 2,
+     "kickoff": "2027-01-16T15:00:00Z"
+    },
+    {
+     "gw": 22,
+     "opponent": "MUN",
+     "home": false,
+     "difficulty": 3,
+     "kickoff": "2027-01-24T16:30:00Z"
+    }
+   ],
+   "ep_next": 4.7,
+   "minutes_season": 1278,
+   "_current_gw": 19,
    "minutes_last6": [
     90,
     90,
+    77,
     90,
     90,
-    90,
-    90
+    0
    ],
-   "mins_last6_total": 540,
-   "points_last6": 47,
-   "pick_position": 10,
-   "is_captain": true,
+   "mins_last6_total": 437,
+   "points_last6": 28,
+   "pick_position": 5,
+   "is_captain": false,
    "is_vice": false,
-   "proj": 7.91,
+   "proj": 4.73,
    "flag": ""
   },
   {
@@ -800,21 +741,14 @@
    "club": "LEE",
    "club_name": "Leeds",
    "price": 6.6,
-   "total_points": 91,
-   "form": 6.0,
-   "points_per_game": 5.1,
-   "selected_by": 33.1,
+   "total_points": 103,
+   "form": 7.7,
+   "points_per_game": 5.4,
+   "selected_by": 33.4,
    "status": "a",
    "news": "",
    "chance_of_playing": 100.0,
    "next_fixtures": [
-    {
-     "gw": 19,
-     "opponent": "EVE",
-     "home": true,
-     "difficulty": 3,
-     "kickoff": "2027-01-01T20:00:00Z"
-    },
     {
      "gw": 20,
      "opponent": "MCI",
@@ -828,223 +762,220 @@
      "home": false,
      "difficulty": 3,
      "kickoff": "2027-01-17T16:30:00Z"
+    },
+    {
+     "gw": 22,
+     "opponent": "CHE",
+     "home": true,
+     "difficulty": 3,
+     "kickoff": "2027-01-25T20:00:00Z"
     }
    ],
-   "ep_next": 6.0,
-   "minutes_season": 1545,
-   "_current_gw": 18,
+   "ep_next": 7.7,
+   "minutes_season": 1635,
+   "_current_gw": 19,
+   "minutes_last6": [
+    90,
+    90,
+    90,
+    90,
+    66,
+    90
+   ],
+   "mins_last6_total": 516,
+   "points_last6": 46,
+   "pick_position": 9,
+   "is_captain": false,
+   "is_vice": false,
+   "proj": 7.18,
+   "flag": ""
+  },
+  {
+   "id": 411,
+   "name": "Haaland",
+   "full_name": "Erling Haaland",
+   "pos_id": 4,
+   "pos": "هجوم",
+   "team_id": 15,
+   "club": "MCI",
+   "club_name": "Man City",
+   "price": 15.9,
+   "total_points": 128,
+   "form": 6.5,
+   "points_per_game": 7.1,
+   "selected_by": 78.9,
+   "status": "a",
+   "news": "",
+   "chance_of_playing": 100.0,
+   "next_fixtures": [
+    {
+     "gw": 20,
+     "opponent": "LEE",
+     "home": false,
+     "difficulty": 4,
+     "kickoff": "2027-01-06T20:15:00Z"
+    },
+    {
+     "gw": 21,
+     "opponent": "NFO",
+     "home": true,
+     "difficulty": 2,
+     "kickoff": "2027-01-16T15:00:00Z"
+    },
+    {
+     "gw": 22,
+     "opponent": "BHA",
+     "home": false,
+     "difficulty": 4,
+     "kickoff": "2027-01-23T20:00:00Z"
+    }
+   ],
+   "ep_next": 6.5,
+   "minutes_season": 1609,
+   "_current_gw": 19,
    "minutes_last6": [
     90,
     90,
     90,
     90,
     90,
-    66
+    0
    ],
-   "mins_last6_total": 516,
-   "points_last6": 36,
-   "pick_position": 9,
-   "is_captain": false,
+   "mins_last6_total": 450,
+   "points_last6": 39,
+   "pick_position": 10,
+   "is_captain": true,
    "is_vice": false,
-   "proj": 6.01,
+   "proj": 6.35,
    "flag": ""
   },
   {
-   "id": 166,
-   "name": "N.Jackson",
-   "full_name": "Nicolas Jackson",
+   "id": 106,
+   "name": "Thiago",
+   "full_name": "Igor Thiago Nascimento Rodrigues",
    "pos_id": 4,
    "pos": "هجوم",
-   "team_id": 2,
-   "club": "AVL",
-   "club_name": "Aston Villa",
-   "price": 7.0,
-   "total_points": 94,
-   "form": 6.0,
-   "points_per_game": 5.5,
-   "selected_by": 28.0,
+   "team_id": 4,
+   "club": "BRE",
+   "club_name": "Brentford",
+   "price": 8.0,
+   "total_points": 63,
+   "form": 5.5,
+   "points_per_game": 4.2,
+   "selected_by": 13.1,
    "status": "a",
    "news": "",
-   "chance_of_playing": null,
+   "chance_of_playing": 100.0,
    "next_fixtures": [
     {
-     "gw": 19,
-     "opponent": "BOU",
-     "home": false,
-     "difficulty": 3,
-     "kickoff": "2027-01-02T17:30:00Z"
-    },
-    {
      "gw": 20,
-     "opponent": "EVE",
+     "opponent": "ARS",
      "home": false,
-     "difficulty": 3,
+     "difficulty": 5,
      "kickoff": "2027-01-05T19:30:00Z"
     },
     {
      "gw": 21,
-     "opponent": "MUN",
+     "opponent": "BHA",
      "home": true,
-     "difficulty": 2,
-     "kickoff": "2027-01-16T17:30:00Z"
+     "difficulty": 4,
+     "kickoff": "2027-01-18T20:00:00Z"
+    },
+    {
+     "gw": 22,
+     "opponent": "EVE",
+     "home": false,
+     "difficulty": 3,
+     "kickoff": "2027-01-24T14:00:00Z"
     }
    ],
-   "ep_next": 6.0,
-   "minutes_season": 1341,
-   "_current_gw": 18,
+   "ep_next": 5.5,
+   "minutes_season": 1264,
+   "_current_gw": 19,
    "minutes_last6": [
-    73,
-    59,
     90,
-    87,
-    76,
-    80
+    90,
+    80,
+    90,
+    90,
+    0
    ],
-   "mins_last6_total": 465,
-   "points_last6": 36,
+   "mins_last6_total": 440,
+   "points_last6": 33,
    "pick_position": 11,
    "is_captain": false,
    "is_vice": false,
-   "proj": 5.91,
+   "proj": 4.84,
    "flag": ""
   }
  ],
  "lineup": {
   "formation": "3-4-3",
   "starters": [
-   109,
+   385,
    115,
-   334,
-   330,
+   598,
+   534,
    453,
-   40,
    124,
-   95,
-   411,
+   15,
+   366,
    346,
-   166
+   411,
+   106
   ],
-  "captain": 453,
-  "vice": 411,
+  "captain": 346,
+  "vice": 453,
   "bench": [
-   1,
-   279,
-   60,
-   68
+   110,
+   368,
+   539,
+   4
   ],
-  "projected_points": 67.3,
-  "captain_name": "Barnes",
-  "vice_name": "Haaland",
+  "projected_points": 61.7,
+  "captain_name": "Calvert-Lewin",
+  "vice_name": "Barnes",
   "current_captain_name": "Haaland"
  },
  "transfers": [
   {
-   "out_id": 68,
-   "out_name": "Tavernier",
-   "out_club": "BOU",
-   "out_pos_id": 3,
-   "out_price": 6.6,
-   "out_proj": 2.44,
+   "out_id": 110,
+   "out_name": "Rushworth",
+   "out_club": "COV",
+   "out_pos_id": 1,
+   "out_price": 4.4,
+   "out_proj": 1.74,
    "out_flag": "",
    "candidates": [
     {
-     "id": 366,
-     "name": "Wirtz",
-     "club": "LIV",
-     "pos_id": 3,
-     "price": 8.1,
-     "total_points": 105,
-     "form": 6.3,
-     "points_per_game": 5.8,
-     "minutes_season": 1430,
+     "id": 109,
+     "name": "Verbruggen",
+     "club": "BHA",
+     "pos_id": 1,
+     "price": 5.0,
+     "total_points": 99,
+     "form": 4.7,
+     "points_per_game": 5.5,
+     "minutes_season": 1620,
      "next_fixtures": [
       {
-       "gw": 19,
-       "opponent": "COV",
-       "home": true,
-       "difficulty": 2,
-       "kickoff": "2027-01-02T15:00:00Z"
-      },
-      {
        "gw": 20,
-       "opponent": "SUN",
-       "home": false,
-       "difficulty": 3,
-       "kickoff": "2027-01-05T20:15:00Z"
-      }
-     ],
-     "extra_cost": 1.5,
-     "score": 6.47
-    },
-    {
-     "id": 159,
-     "name": "Caicedo",
-     "club": "CHE",
-     "pos_id": 3,
-     "price": 5.3,
-     "total_points": 61,
-     "form": 7.0,
-     "points_per_game": 4.4,
-     "minutes_season": 1053,
-     "next_fixtures": [
-      {
-       "gw": 19,
-       "opponent": "NEW",
-       "home": true,
-       "difficulty": 3,
-       "kickoff": "2027-01-03T14:00:00Z"
-      },
-      {
-       "gw": 20,
-       "opponent": "CRY",
-       "home": false,
-       "difficulty": 2,
-       "kickoff": "2027-01-06T19:30:00Z"
-      }
-     ],
-     "extra_cost": -1.3,
-     "score": 6.14
-    },
-    {
-     "id": 15,
-     "name": "Ødegaard",
-     "club": "ARS",
-     "pos_id": 3,
-     "price": 6.9,
-     "total_points": 87,
-     "form": 5.2,
-     "points_per_game": 4.8,
-     "minutes_season": 1473,
-     "next_fixtures": [
-      {
-       "gw": 19,
-       "opponent": "IPS",
-       "home": true,
-       "difficulty": 2,
-       "kickoff": "2027-01-02T15:00:00Z"
-      },
-      {
-       "gw": 20,
-       "opponent": "BRE",
+       "opponent": "BOU",
        "home": true,
        "difficulty": 3,
        "kickoff": "2027-01-05T19:30:00Z"
+      },
+      {
+       "gw": 21,
+       "opponent": "BRE",
+       "home": false,
+       "difficulty": 4,
+       "kickoff": "2027-01-18T20:00:00Z"
       }
      ],
-     "extra_cost": 0.3,
-     "score": 5.35
-    }
-   ]
-  },
-  {
-   "out_id": 1,
-   "out_name": "Raya",
-   "out_club": "ARS",
-   "out_pos_id": 1,
-   "out_price": 6.2,
-   "out_proj": 2.73,
-   "out_flag": "",
-   "candidates": [
+     "extra_cost": 0.6,
+     "score": 5.17
+    },
     {
      "id": 572,
      "name": "Tzolakis",
@@ -1052,56 +983,27 @@
      "pos_id": 1,
      "price": 4.8,
      "total_points": 88,
-     "form": 4.7,
+     "form": 4.2,
      "points_per_game": 4.9,
      "minutes_season": 1620,
      "next_fixtures": [
-      {
-       "gw": 19,
-       "opponent": "SUN",
-       "home": false,
-       "difficulty": 3,
-       "kickoff": "2027-01-02T15:00:00Z"
-      },
       {
        "gw": 20,
        "opponent": "NFO",
        "home": false,
        "difficulty": 3,
        "kickoff": "2027-01-05T19:30:00Z"
-      }
-     ],
-     "extra_cost": -1.4,
-     "score": 4.78
-    },
-    {
-     "id": 529,
-     "name": "Roefs",
-     "club": "SUN",
-     "pos_id": 1,
-     "price": 4.8,
-     "total_points": 70,
-     "form": 4.2,
-     "points_per_game": 3.9,
-     "minutes_season": 1620,
-     "next_fixtures": [
-      {
-       "gw": 19,
-       "opponent": "HUL",
-       "home": true,
-       "difficulty": 3,
-       "kickoff": "2027-01-02T15:00:00Z"
       },
       {
-       "gw": 20,
-       "opponent": "LIV",
+       "gw": 21,
+       "opponent": "ARS",
        "home": true,
        "difficulty": 4,
-       "kickoff": "2027-01-05T20:15:00Z"
+       "kickoff": "2027-01-16T15:00:00Z"
       }
      ],
-     "extra_cost": -1.4,
-     "score": 4.2
+     "extra_cost": 0.4,
+     "score": 4.48
     },
     {
      "id": 597,
@@ -1110,67 +1012,96 @@
      "pos_id": 1,
      "price": 5.1,
      "total_points": 64,
-     "form": 4.2,
+     "form": 3.8,
      "points_per_game": 3.8,
      "minutes_season": 1530,
      "next_fixtures": [
-      {
-       "gw": 19,
-       "opponent": "BOU",
-       "home": false,
-       "difficulty": 3,
-       "kickoff": "2027-01-02T17:30:00Z"
-      },
       {
        "gw": 20,
        "opponent": "EVE",
        "home": false,
        "difficulty": 3,
        "kickoff": "2027-01-05T19:30:00Z"
+      },
+      {
+       "gw": 21,
+       "opponent": "MUN",
+       "home": true,
+       "difficulty": 2,
+       "kickoff": "2027-01-16T17:30:00Z"
       }
      ],
-     "extra_cost": -1.1,
-     "score": 4.04
+     "extra_cost": 0.7,
+     "score": 3.8
     }
    ]
   },
   {
-   "out_id": 60,
-   "out_name": "Hill",
-   "out_club": "BOU",
+   "out_id": 4,
+   "out_name": "Gabriel",
+   "out_club": "ARS",
    "out_pos_id": 2,
-   "out_price": 6.0,
-   "out_proj": 3.19,
-   "out_flag": "مشكوك فيه",
+   "out_price": 8.4,
+   "out_proj": 3.62,
+   "out_flag": "",
    "candidates": [
     {
-     "id": 534,
-     "name": "Hume",
-     "club": "SUN",
+     "id": 504,
+     "name": "Vuskovic",
+     "club": "BHA",
      "pos_id": 2,
-     "price": 4.2,
-     "total_points": 68,
-     "form": 6.0,
-     "points_per_game": 4.0,
-     "minutes_season": 1360,
+     "price": 5.7,
+     "total_points": 107,
+     "form": 5.2,
+     "points_per_game": 5.9,
+     "minutes_season": 1560,
      "next_fixtures": [
       {
-       "gw": 19,
-       "opponent": "HUL",
+       "gw": 20,
+       "opponent": "BOU",
        "home": true,
        "difficulty": 3,
-       "kickoff": "2027-01-02T15:00:00Z"
+       "kickoff": "2027-01-05T19:30:00Z"
       },
+      {
+       "gw": 21,
+       "opponent": "BRE",
+       "home": false,
+       "difficulty": 4,
+       "kickoff": "2027-01-18T20:00:00Z"
+      }
+     ],
+     "extra_cost": -2.7,
+     "score": 5.64
+    },
+    {
+     "id": 533,
+     "name": "Mukiele",
+     "club": "SUN",
+     "pos_id": 2,
+     "price": 5.3,
+     "total_points": 67,
+     "form": 4.2,
+     "points_per_game": 4.2,
+     "minutes_season": 1400,
+     "next_fixtures": [
       {
        "gw": 20,
        "opponent": "LIV",
        "home": true,
        "difficulty": 4,
        "kickoff": "2027-01-05T20:15:00Z"
+      },
+      {
+       "gw": 21,
+       "opponent": "CHE",
+       "home": false,
+       "difficulty": 4,
+       "kickoff": "2027-01-16T15:00:00Z"
       }
      ],
-     "extra_cost": -1.8,
-     "score": 5.36
+     "extra_cost": -3.1,
+     "score": 4.15
     },
     {
      "id": 566,
@@ -1179,56 +1110,125 @@
      "pos_id": 2,
      "price": 5.3,
      "total_points": 85,
-     "form": 5.5,
+     "form": 4.0,
      "points_per_game": 4.7,
      "minutes_season": 1620,
      "next_fixtures": [
-      {
-       "gw": 19,
-       "opponent": "AVL",
-       "home": true,
-       "difficulty": 3,
-       "kickoff": "2027-01-02T17:30:00Z"
-      },
       {
        "gw": 20,
        "opponent": "BHA",
        "home": false,
        "difficulty": 4,
        "kickoff": "2027-01-05T19:30:00Z"
+      },
+      {
+       "gw": 21,
+       "opponent": "IPS",
+       "home": true,
+       "difficulty": 2,
+       "kickoff": "2027-01-17T14:00:00Z"
       }
      ],
-     "extra_cost": -0.7,
-     "score": 5.34
-    },
+     "extra_cost": -3.1,
+     "score": 4.11
+    }
+   ]
+  },
+  {
+   "out_id": 539,
+   "out_name": "O'Nien",
+   "out_club": "SUN",
+   "out_pos_id": 2,
+   "out_price": 3.9,
+   "out_proj": 4.45,
+   "out_flag": "",
+   "candidates": [
     {
-     "id": 539,
-     "name": "O'Nien",
-     "club": "SUN",
+     "id": 504,
+     "name": "Vuskovic",
+     "club": "BHA",
      "pos_id": 2,
-     "price": 3.9,
-     "total_points": 59,
-     "form": 5.0,
-     "points_per_game": 4.5,
-     "minutes_season": 1087,
+     "price": 5.7,
+     "total_points": 107,
+     "form": 5.2,
+     "points_per_game": 5.9,
+     "minutes_season": 1560,
      "next_fixtures": [
       {
-       "gw": 19,
-       "opponent": "HUL",
+       "gw": 20,
+       "opponent": "BOU",
        "home": true,
        "difficulty": 3,
-       "kickoff": "2027-01-02T15:00:00Z"
+       "kickoff": "2027-01-05T19:30:00Z"
       },
+      {
+       "gw": 21,
+       "opponent": "BRE",
+       "home": false,
+       "difficulty": 4,
+       "kickoff": "2027-01-18T20:00:00Z"
+      }
+     ],
+     "extra_cost": 1.8,
+     "score": 5.64
+    },
+    {
+     "id": 533,
+     "name": "Mukiele",
+     "club": "SUN",
+     "pos_id": 2,
+     "price": 5.3,
+     "total_points": 67,
+     "form": 4.2,
+     "points_per_game": 4.2,
+     "minutes_season": 1400,
+     "next_fixtures": [
       {
        "gw": 20,
        "opponent": "LIV",
        "home": true,
        "difficulty": 4,
        "kickoff": "2027-01-05T20:15:00Z"
+      },
+      {
+       "gw": 21,
+       "opponent": "CHE",
+       "home": false,
+       "difficulty": 4,
+       "kickoff": "2027-01-16T15:00:00Z"
       }
      ],
-     "extra_cost": -2.1,
-     "score": 4.94
+     "extra_cost": 1.4,
+     "score": 4.15
+    },
+    {
+     "id": 566,
+     "name": "Silva",
+     "club": "BOU",
+     "pos_id": 2,
+     "price": 5.3,
+     "total_points": 85,
+     "form": 4.0,
+     "points_per_game": 4.7,
+     "minutes_season": 1620,
+     "next_fixtures": [
+      {
+       "gw": 20,
+       "opponent": "BHA",
+       "home": false,
+       "difficulty": 4,
+       "kickoff": "2027-01-05T19:30:00Z"
+      },
+      {
+       "gw": 21,
+       "opponent": "IPS",
+       "home": true,
+       "difficulty": 2,
+       "kickoff": "2027-01-17T14:00:00Z"
+      }
+     ],
+     "extra_cost": 1.4,
+     "score": 4.11
     }
    ]
   }

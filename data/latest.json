@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-02T05:42:34Z",
- "generated_at_cairo": "السبت 2 يناير الساعة 07:42",
+ "generated_at": "2027-01-02T13:24:18Z",
+ "generated_at_cairo": "السبت 2 يناير الساعة 15:24",
  "season": "",
  "gameweek": {
   "current": 19,
@@ -151,9 +151,9 @@
    "club": "BHA",
    "club_name": "Brighton",
    "price": 5.9,
-   "total_points": 117,
-   "form": 5.7,
-   "points_per_game": 6.5,
+   "total_points": 127,
+   "form": 7.3,
+   "points_per_game": 6.7,
    "selected_by": 57.4,
    "status": "a",
    "news": "",
@@ -181,8 +181,8 @@
      "kickoff": "2027-01-23T20:00:00Z"
     }
    ],
-   "ep_next": 5.7,
-   "minutes_season": 1461,
+   "ep_next": 7.3,
+   "minutes_season": 1506,
    "_current_gw": 19,
    "minutes_last6": [
     67,
@@ -190,14 +190,14 @@
     86,
     80,
     67,
-    0
+    29
    ],
-   "mins_last6_total": 390,
-   "points_last6": 34,
+   "mins_last6_total": 419,
+   "points_last6": 44,
    "pick_position": 2,
    "is_captain": false,
    "is_vice": false,
-   "proj": 6.02,
+   "proj": 7.41,
    "flag": ""
   },
   {
@@ -449,7 +449,7 @@
    "total_points": 115,
    "form": 6.7,
    "points_per_game": 6.4,
-   "selected_by": 31.4,
+   "selected_by": 31.5,
    "status": "a",
    "news": "",
    "chance_of_playing": null,
@@ -505,9 +505,9 @@
    "club": "BHA",
    "club_name": "Brighton",
    "price": 6.4,
-   "total_points": 108,
-   "form": 4.8,
-   "points_per_game": 6.0,
+   "total_points": 109,
+   "form": 5.0,
+   "points_per_game": 5.7,
    "selected_by": 49.5,
    "status": "a",
    "news": "",
@@ -535,8 +535,8 @@
      "kickoff": "2027-01-23T20:00:00Z"
     }
    ],
-   "ep_next": 4.8,
-   "minutes_season": 1600,
+   "ep_next": 5.0,
+   "minutes_season": 1645,
    "_current_gw": 19,
    "minutes_last6": [
     90,
@@ -544,14 +544,14 @@
     90,
     90,
     90,
-    0
+    27
    ],
-   "mins_last6_total": 450,
-   "points_last6": 29,
+   "mins_last6_total": 477,
+   "points_last6": 30,
    "pick_position": 7,
    "is_captain": false,
    "is_vice": false,
-   "proj": 5.18,
+   "proj": 5.29,
    "flag": ""
   },
   {
@@ -626,7 +626,7 @@
    "total_points": 105,
    "form": 4.7,
    "points_per_game": 5.8,
-   "selected_by": 39.2,
+   "selected_by": 39.3,
    "status": "a",
    "news": "",
    "chance_of_playing": 100.0,
@@ -744,7 +744,7 @@
    "total_points": 103,
    "form": 7.7,
    "points_per_game": 5.4,
-   "selected_by": 33.5,
+   "selected_by": 33.6,
    "status": "a",
    "news": "",
    "chance_of_playing": 100.0,
@@ -862,7 +862,7 @@
    "total_points": 63,
    "form": 5.5,
    "points_per_game": 4.2,
-   "selected_by": 13.1,
+   "selected_by": 13.0,
    "status": "a",
    "news": "",
    "chance_of_playing": 100.0,
@@ -924,17 +924,17 @@
    411,
    106
   ],
-  "captain": 346,
-  "vice": 453,
+  "captain": 115,
+  "vice": 346,
   "bench": [
    110,
    368,
    539,
    4
   ],
-  "projected_points": 61.7,
-  "captain_name": "Calvert-Lewin",
-  "vice_name": "Barnes",
+  "projected_points": 63.2,
+  "captain_name": "De Cuyper",
+  "vice_name": "Calvert-Lewin",
   "current_captain_name": "Haaland"
  },
  "transfers": [
@@ -953,10 +953,10 @@
      "club": "BHA",
      "pos_id": 1,
      "price": 5.0,
-     "total_points": 99,
-     "form": 4.7,
-     "points_per_game": 5.5,
-     "minutes_season": 1620,
+     "total_points": 101,
+     "form": 5.0,
+     "points_per_game": 5.3,
+     "minutes_season": 1665,
      "next_fixtures": [
       {
        "gw": 20,
@@ -974,7 +974,7 @@
       }
      ],
      "extra_cost": 0.6,
-     "score": 5.17
+     "score": 5.27
     },
     {
      "id": 572,
@@ -1051,10 +1051,10 @@
      "club": "BHA",
      "pos_id": 2,
      "price": 5.7,
-     "total_points": 107,
-     "form": 5.2,
-     "points_per_game": 5.9,
-     "minutes_season": 1560,
+     "total_points": 108,
+     "form": 5.3,
+     "points_per_game": 5.7,
+     "minutes_season": 1605,
      "next_fixtures": [
       {
        "gw": 20,
@@ -1072,7 +1072,7 @@
       }
      ],
      "extra_cost": -2.7,
-     "score": 5.64
+     "score": 5.62
     },
     {
      "id": 533,
@@ -1149,10 +1149,10 @@
      "club": "BHA",
      "pos_id": 2,
      "price": 5.7,
-     "total_points": 107,
-     "form": 5.2,
-     "points_per_game": 5.9,
-     "minutes_season": 1560,
+     "total_points": 108,
+     "form": 5.3,
+     "points_per_game": 5.7,
+     "minutes_season": 1605,
      "next_fixtures": [
       {
        "gw": 20,
@@ -1170,7 +1170,7 @@
       }
      ],
      "extra_cost": 1.8,
-     "score": 5.64
+     "score": 5.62
     },
     {
      "id": 533,

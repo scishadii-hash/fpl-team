@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T23:26:36Z",
- "generated_at_cairo": "السبت 2 يناير الساعة 01:26",
+ "generated_at": "2027-01-02T05:42:34Z",
+ "generated_at_cairo": "السبت 2 يناير الساعة 07:42",
  "season": "",
  "gameweek": {
   "current": 19,
@@ -17,7 +17,7 @@
   "manager": "Shady Top 1",
   "bank": 2.3,
   "squad_value": 104.1,
-  "total_points": 949,
+  "total_points": 965,
   "event_points": 16,
   "picks_gameweek": 19,
   "active_chip": "freehit"
@@ -622,7 +622,7 @@
    "team_id": 14,
    "club": "LIV",
    "club_name": "Liverpool",
-   "price": 8.1,
+   "price": 8.2,
    "total_points": 105,
    "form": 4.7,
    "points_per_game": 5.8,
@@ -744,7 +744,7 @@
    "total_points": 103,
    "form": 7.7,
    "points_per_game": 5.4,
-   "selected_by": 33.4,
+   "selected_by": 33.5,
    "status": "a",
    "news": "",
    "chance_of_playing": 100.0,
